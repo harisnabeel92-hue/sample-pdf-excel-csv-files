@@ -1,0 +1,1380 @@
+﻿Contact ID,First name,Last name,Email,Company,State,Salesperson,Lead status,Created,Notes
+100001,Noah,Nguyen,noah.nguyen1@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Unsubscribed,2024-01-23,Met at the spring trade show
+100002,Diego,Muller,diego.muller2@initech.example,Initech LLC,California,Aisha Rahman,New,2024-01-26,"Wants ""annual plan"" pricing"
+100003,Priya,Silva,priya.silva3@stark.example,Stark Ltd,Colorado,Dana Whitfield,Customer,2024-03-21,
+100004,Omar,Khan,omar.khan4@hooli.example,Hooli Ltd,New York,Tom Becker,Customer,2024-01-12,
+100005,Hana,Silva,hana.silva5@acme.example,Acme LLC,Texas,Dana Whitfield,Contacted,2024-05-30,"Prefers email,
+not phone"
+100006,Ethan,Khan,ethan.khan6@wayne.example,Wayne LLC,Ohio,Aisha Rahman,New,2023-02-28,
+100007,Zoe,Cohen,zoe.cohen7@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2023-05-06,Met at the spring trade show
+100008,Mia,Brown,mia.brown8@northwind.example,Northwind LLC,Illinois,Marcus Lee,New,2024-04-09,Met at the spring trade show
+100009,Lena,Wright,lena.wright9@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Customer,2024-03-27,"Prefers email,
+not phone"
+100010,Diego,Brown,diego.brown10@initech.example,Initech LLC,California,Dana Whitfield,Customer,2023-03-12,"Wants ""annual plan"" pricing"
+100011,Ava,Nguyen,ava.nguyen11@stark.example,Stark LLC,Colorado,Tom Becker,Unsubscribed,2023-05-22,
+100012,Ivan,Brown,ivan.brown12@hooli.example,Hooli Ltd,New York,Aisha Rahman,Contacted,2023-07-20,"Asked for a quote, call back Friday"
+100013,Hana,Garcia,hana.garcia13@acme.example,Acme Inc,Texas,Marcus Lee,Qualified,2023-02-13,"Asked for a quote, call back Friday"
+100014,Ethan,Brown,ethan.brown14@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2023-02-16,
+100015,Zoe,Silva,zoe.silva15@globex.example,Globex LLC,Florida,Dana Whitfield,Customer,2023-07-05,
+100016,Ivan,Khan,ivan.khan16@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Contacted,2023-06-10,
+100017,Noah,Garcia,noah.garcia17@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Customer,2024-04-08,
+100018,Diego,Muller,diego.muller18@initech.example,Initech Inc,California,Dana Whitfield,New,2023-12-29,"Wants ""annual plan"" pricing"
+100019,Ava,Wright,ava.wright19@stark.example,Stark Ltd,Colorado,Marcus Lee,Unsubscribed,2023-10-21,"Asked for a quote, call back Friday"
+100020,Ivan,Khan,ivan.khan20@hooli.example,Hooli Ltd,New York,Tom Becker,New,2024-02-25,Met at the spring trade show
+100021,Noah,Wright,noah.wright21@acme.example,Acme LLC,Texas,Dana Whitfield,Unsubscribed,2023-08-04,"Prefers email,
+not phone"
+100022,Diego,Muller,diego.muller22@wayne.example,Wayne Inc,Ohio,Aisha Rahman,Customer,2023-02-12,
+100023,Zoe,Wright,zoe.wright23@globex.example,Globex LLC,Florida,Sofia Reyes,Unsubscribed,2023-10-13,
+100024,Mia,Lopez,mia.lopez24@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Qualified,2024-04-29,
+100025,Hana,Wright,hana.wright25@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Qualified,2023-12-14,Met at the spring trade show
+100026,Liam,Smith,liam.smith26@initech.example,Initech Inc,California,Dana Whitfield,Qualified,2023-11-03,
+100027,Priya,Cohen,priya.cohen27@stark.example,Stark LLC,Colorado,Aisha Rahman,Unsubscribed,2024-03-21,Met at the spring trade show
+100028,Ivan,Smith,ivan.smith28@hooli.example,Hooli Inc,New York,Tom Becker,New,2023-09-18,"Prefers email,
+not phone"
+100029,Lena,Garcia,lena.garcia29@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2024-04-12,"Prefers email,
+not phone"
+100030,Ethan,Lopez,ethan.lopez30@wayne.example,Wayne Inc,Ohio,Tom Becker,New,2023-09-20,Met at the spring trade show
+100031,Priya,Wright,priya.wright31@globex.example,Globex LLC,Florida,Dana Whitfield,Customer,2023-03-23,
+100032,Mia,Muller,mia.muller32@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Unsubscribed,2023-06-06,"Wants ""annual plan"" pricing"
+100033,Noah,Garcia,noah.garcia33@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,New,2023-06-05,"Wants ""annual plan"" pricing"
+100034,Liam,Muller,liam.muller34@initech.example,Initech Inc,California,Aisha Rahman,Customer,2023-07-14,
+100035,Zoe,Silva,zoe.silva35@stark.example,Stark LLC,Colorado,Marcus Lee,New,2024-03-05,
+100036,Ivan,Muller,ivan.muller36@hooli.example,Hooli LLC,New York,Tom Becker,New,2023-02-10,"Asked for a quote, call back Friday"
+100037,Lena,Wright,lena.wright37@acme.example,Acme LLC,Texas,Dana Whitfield,Unsubscribed,2023-05-20,"Wants ""annual plan"" pricing"
+100038,Ethan,Brown,ethan.brown38@wayne.example,Wayne LLC,Ohio,Marcus Lee,New,2023-12-05,"Asked for a quote, call back Friday"
+100039,Ava,Garcia,ava.garcia39@globex.example,Globex LLC,Florida,Tom Becker,Contacted,2023-03-31,"Asked for a quote, call back Friday"
+100040,Ivan,Muller,ivan.muller40@northwind.example,Northwind LLC,Illinois,Dana Whitfield,New,2024-02-01,
+100041,Lena,Garcia,lena.garcia41@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Contacted,2024-01-03,"Wants ""annual plan"" pricing"
+100042,Liam,Lopez,liam.lopez42@initech.example,Initech LLC,California,Tom Becker,Unsubscribed,2024-04-15,Met at the spring trade show
+100043,Zoe,Garcia,zoe.garcia43@stark.example,Stark Inc,Colorado,Aisha Rahman,New,2023-01-02,
+100044,Ivan,Smith,ivan.smith44@hooli.example,Hooli Inc,New York,Aisha Rahman,Unsubscribed,2024-03-24,
+100045,Noah,Silva,noah.silva45@acme.example,Acme LLC,Texas,Dana Whitfield,Qualified,2023-08-20,"Prefers email,
+not phone"
+100046,Liam,Brown,liam.brown46@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Unsubscribed,2024-02-07,"Prefers email,
+not phone"
+100047,Zoe,Silva,zoe.silva47@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2023-05-10,
+100048,Mia,Brown,mia.brown48@northwind.example,Northwind Ltd,Illinois,Tom Becker,Contacted,2023-03-30,
+100049,Lena,Silva,lena.silva49@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Unsubscribed,2023-03-29,
+100050,Diego,Smith,diego.smith50@initech.example,Initech Ltd,California,Sofia Reyes,Customer,2024-01-06,"Asked for a quote, call back Friday"
+100051,Ava,Cohen,ava.cohen51@stark.example,Stark Inc,Colorado,Sofia Reyes,Qualified,2023-11-30,
+100052,Mia,Muller,mia.muller52@hooli.example,Hooli Ltd,New York,Aisha Rahman,Customer,2024-06-12,"Prefers email,
+not phone"
+100053,Hana,Wright,hana.wright53@acme.example,Acme Inc,Texas,Marcus Lee,Qualified,2024-03-15,Met at the spring trade show
+100054,Liam,Khan,liam.khan54@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Customer,2023-07-18,Met at the spring trade show
+100055,Priya,Wright,priya.wright55@globex.example,Globex LLC,Florida,Tom Becker,Contacted,2023-03-15,"Prefers email,
+not phone"
+100056,Mia,Smith,mia.smith56@northwind.example,Northwind Inc,Illinois,Aisha Rahman,Unsubscribed,2024-06-20,"Asked for a quote, call back Friday"
+100057,Noah,Cohen,noah.cohen57@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Unsubscribed,2023-09-13,
+100058,Diego,Lopez,diego.lopez58@initech.example,Initech Inc,California,Marcus Lee,Unsubscribed,2023-12-29,
+100059,Ava,Garcia,ava.garcia59@stark.example,Stark LLC,Colorado,Aisha Rahman,Unsubscribed,2024-02-06,
+100060,Omar,Khan,omar.khan60@hooli.example,Hooli LLC,New York,Dana Whitfield,Customer,2024-05-07,
+100061,Noah,Cohen,noah.cohen61@acme.example,Acme LLC,Texas,Tom Becker,Customer,2023-02-13,
+100062,Liam,Khan,liam.khan62@wayne.example,Wayne Ltd,Ohio,Tom Becker,Customer,2024-06-18,
+100063,Zoe,Cohen,zoe.cohen63@globex.example,Globex LLC,Florida,Tom Becker,Qualified,2024-03-09,"Prefers email,
+not phone"
+100064,Ivan,Muller,ivan.muller64@northwind.example,Northwind LLC,Illinois,Marcus Lee,New,2023-03-10,"Prefers email,
+not phone"
+100065,Lena,Wright,lena.wright65@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Contacted,2024-05-26,
+100066,Ethan,Lopez,ethan.lopez66@initech.example,Initech Ltd,California,Sofia Reyes,New,2023-07-30,
+100067,Ava,Silva,ava.silva67@stark.example,Stark LLC,Colorado,Marcus Lee,Contacted,2024-01-13,
+100068,Mia,Muller,mia.muller68@hooli.example,Hooli Inc,New York,Dana Whitfield,Contacted,2023-03-18,"Prefers email,
+not phone"
+100069,Lena,Wright,lena.wright69@acme.example,Acme LLC,Texas,Aisha Rahman,Contacted,2023-04-10,"Prefers email,
+not phone"
+100070,Liam,Muller,liam.muller70@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Customer,2023-02-24,
+100071,Zoe,Wright,zoe.wright71@globex.example,Globex Ltd,Florida,Tom Becker,Contacted,2023-03-23,"Prefers email,
+not phone"
+100072,Mia,Khan,mia.khan72@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Qualified,2024-01-28,
+100073,Lena,Wright,lena.wright73@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Qualified,2024-06-19,"Asked for a quote, call back Friday"
+100074,Ethan,Muller,ethan.muller74@initech.example,Initech LLC,California,Aisha Rahman,Unsubscribed,2024-02-11,
+100075,Ava,Wright,ava.wright75@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2023-11-10,Met at the spring trade show
+100076,Ivan,Lopez,ivan.lopez76@hooli.example,Hooli LLC,New York,Aisha Rahman,New,2023-09-02,
+100077,Noah,Wright,noah.wright77@acme.example,Acme LLC,Texas,Aisha Rahman,Customer,2023-05-16,Met at the spring trade show
+100078,Diego,Khan,diego.khan78@wayne.example,Wayne Inc,Ohio,Tom Becker,Contacted,2023-05-27,"Asked for a quote, call back Friday"
+100079,Priya,Nguyen,priya.nguyen79@globex.example,Globex Inc,Florida,Marcus Lee,Customer,2024-03-17,
+100080,Ivan,Muller,ivan.muller80@northwind.example,Northwind Inc,Illinois,Marcus Lee,Contacted,2024-02-17,Met at the spring trade show
+100081,Hana,Cohen,hana.cohen81@umbrella.example,Umbrella LLC,Washington,Tom Becker,Contacted,2024-06-07,"Asked for a quote, call back Friday"
+100082,Liam,Smith,liam.smith82@initech.example,Initech LLC,California,Sofia Reyes,Qualified,2024-03-18,"Asked for a quote, call back Friday"
+100083,Ava,Nguyen,ava.nguyen83@stark.example,Stark Ltd,Colorado,Dana Whitfield,New,2024-03-05,Met at the spring trade show
+100084,Ivan,Muller,ivan.muller84@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2023-05-21,"Prefers email,
+not phone"
+100085,Lena,Cohen,lena.cohen85@acme.example,Acme Inc,Texas,Tom Becker,Qualified,2024-04-24,"Prefers email,
+not phone"
+100086,Liam,Smith,liam.smith86@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Customer,2024-06-22,
+100087,Priya,Cohen,priya.cohen87@globex.example,Globex Ltd,Florida,Aisha Rahman,Qualified,2023-01-30,
+100088,Mia,Smith,mia.smith88@northwind.example,Northwind Inc,Illinois,Aisha Rahman,Unsubscribed,2024-04-25,
+100089,Lena,Cohen,lena.cohen89@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Unsubscribed,2024-05-10,
+100090,Liam,Lopez,liam.lopez90@initech.example,Initech LLC,California,Tom Becker,Qualified,2023-05-19,
+100091,Ava,Nguyen,ava.nguyen91@stark.example,Stark Inc,Colorado,Dana Whitfield,Contacted,2023-09-03,
+100092,Mia,Smith,mia.smith92@hooli.example,Hooli Ltd,New York,Aisha Rahman,New,2023-06-14,
+100093,Hana,Cohen,hana.cohen93@acme.example,Acme Ltd,Texas,Tom Becker,Contacted,2023-01-20,"Asked for a quote, call back Friday"
+100094,Diego,Lopez,diego.lopez94@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Unsubscribed,2024-04-27,"Wants ""annual plan"" pricing"
+100095,Zoe,Garcia,zoe.garcia95@globex.example,Globex Ltd,Florida,Sofia Reyes,Qualified,2024-02-06,"Asked for a quote, call back Friday"
+100096,Ivan,Muller,ivan.muller96@northwind.example,Northwind Inc,Illinois,Aisha Rahman,Contacted,2024-03-12,
+100097,Hana,Garcia,hana.garcia97@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Customer,2024-06-11,"Wants ""annual plan"" pricing"
+100098,Diego,Muller,diego.muller98@initech.example,Initech LLC,California,Tom Becker,New,2023-05-27,"Asked for a quote, call back Friday"
+100099,Ava,Silva,ava.silva99@stark.example,Stark Inc,Colorado,Dana Whitfield,Qualified,2023-06-03,
+100100,Ivan,Lopez,ivan.lopez100@hooli.example,Hooli LLC,New York,Dana Whitfield,New,2024-03-24,"Prefers email,
+not phone"
+100101,Lena,Wright,lena.wright101@acme.example,Acme Inc,Texas,Tom Becker,Contacted,2023-12-30,Met at the spring trade show
+100102,Liam,Smith,liam.smith102@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Qualified,2024-05-21,"Wants ""annual plan"" pricing"
+100103,Ava,Wright,ava.wright103@globex.example,Globex Inc,Florida,Marcus Lee,Contacted,2023-02-23,"Prefers email,
+not phone"
+100104,Mia,Smith,mia.smith104@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Unsubscribed,2023-03-02,"Asked for a quote, call back Friday"
+100105,Noah,Nguyen,noah.nguyen105@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Unsubscribed,2023-07-07,"Asked for a quote, call back Friday"
+100106,Ethan,Smith,ethan.smith106@initech.example,Initech Ltd,California,Aisha Rahman,Unsubscribed,2023-11-11,
+100107,Priya,Cohen,priya.cohen107@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2024-01-17,"Asked for a quote, call back Friday"
+100108,Ivan,Smith,ivan.smith108@hooli.example,Hooli Ltd,New York,Aisha Rahman,Contacted,2023-02-18,Met at the spring trade show
+100109,Lena,Garcia,lena.garcia109@acme.example,Acme Ltd,Texas,Sofia Reyes,Customer,2024-02-16,"Prefers email,
+not phone"
+100110,Liam,Muller,liam.muller110@wayne.example,Wayne LLC,Ohio,Tom Becker,New,2023-04-13,"Asked for a quote, call back Friday"
+100111,Ava,Cohen,ava.cohen111@globex.example,Globex Ltd,Florida,Sofia Reyes,Customer,2023-02-11,"Prefers email,
+not phone"
+100112,Omar,Brown,omar.brown112@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Unsubscribed,2023-04-15,"Asked for a quote, call back Friday"
+100113,Hana,Nguyen,hana.nguyen113@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Customer,2024-03-23,
+100114,Diego,Smith,diego.smith114@initech.example,Initech LLC,California,Dana Whitfield,Contacted,2023-04-13,Met at the spring trade show
+100115,Ava,Nguyen,ava.nguyen115@stark.example,Stark Inc,Colorado,Tom Becker,New,2023-03-19,"Wants ""annual plan"" pricing"
+100116,Mia,Brown,mia.brown116@hooli.example,Hooli Inc,New York,Tom Becker,Customer,2024-02-25,
+100117,Hana,Wright,hana.wright117@acme.example,Acme LLC,Texas,Aisha Rahman,Customer,2023-09-29,
+100118,Diego,Khan,diego.khan118@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2024-01-22,
+100119,Ava,Cohen,ava.cohen119@globex.example,Globex Ltd,Florida,Dana Whitfield,New,2023-12-04,"Prefers email,
+not phone"
+100120,Ivan,Khan,ivan.khan120@northwind.example,Northwind Inc,Illinois,Marcus Lee,Unsubscribed,2023-04-11,"Asked for a quote, call back Friday"
+100121,Noah,Wright,noah.wright121@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Customer,2023-04-10,
+100122,Ethan,Smith,ethan.smith122@initech.example,Initech LLC,California,Sofia Reyes,Customer,2023-11-15,"Wants ""annual plan"" pricing"
+100123,Zoe,Silva,zoe.silva123@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2023-01-30,"Wants ""annual plan"" pricing"
+100124,Mia,Lopez,mia.lopez124@hooli.example,Hooli LLC,New York,Dana Whitfield,Unsubscribed,2023-12-23,
+100125,Hana,Wright,hana.wright125@acme.example,Acme Ltd,Texas,Dana Whitfield,Customer,2023-12-30,"Prefers email,
+not phone"
+100126,Diego,Khan,diego.khan126@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Qualified,2023-11-03,
+100127,Zoe,Wright,zoe.wright127@globex.example,Globex LLC,Florida,Tom Becker,Contacted,2023-04-12,"Wants ""annual plan"" pricing"
+100128,Mia,Lopez,mia.lopez128@northwind.example,Northwind Inc,Illinois,Tom Becker,New,2023-08-05,Met at the spring trade show
+100129,Lena,Nguyen,lena.nguyen129@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Contacted,2023-07-03,"Asked for a quote, call back Friday"
+100130,Diego,Brown,diego.brown130@initech.example,Initech Inc,California,Tom Becker,Unsubscribed,2023-12-17,
+100131,Priya,Nguyen,priya.nguyen131@stark.example,Stark Inc,Colorado,Dana Whitfield,Unsubscribed,2023-10-01,"Prefers email,
+not phone"
+100132,Omar,Khan,omar.khan132@hooli.example,Hooli Ltd,New York,Dana Whitfield,Qualified,2023-02-18,
+100133,Hana,Garcia,hana.garcia133@acme.example,Acme Inc,Texas,Marcus Lee,Qualified,2023-03-05,"Prefers email,
+not phone"
+100134,Liam,Lopez,liam.lopez134@wayne.example,Wayne Inc,Ohio,Tom Becker,Unsubscribed,2023-07-22,
+100135,Zoe,Nguyen,zoe.nguyen135@globex.example,Globex Inc,Florida,Dana Whitfield,Qualified,2023-12-08,
+100136,Omar,Khan,omar.khan136@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Qualified,2024-06-04,
+100137,Hana,Garcia,hana.garcia137@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Unsubscribed,2024-04-08,
+100138,Ethan,Lopez,ethan.lopez138@initech.example,Initech Inc,California,Marcus Lee,Customer,2023-04-29,"Wants ""annual plan"" pricing"
+100139,Ava,Garcia,ava.garcia139@stark.example,Stark Ltd,Colorado,Tom Becker,Qualified,2024-04-14,Met at the spring trade show
+100140,Omar,Lopez,omar.lopez140@hooli.example,Hooli Inc,New York,Tom Becker,Unsubscribed,2023-06-22,"Wants ""annual plan"" pricing"
+100141,Noah,Wright,noah.wright141@acme.example,Acme Ltd,Texas,Tom Becker,New,2023-12-10,Met at the spring trade show
+100142,Liam,Brown,liam.brown142@wayne.example,Wayne Inc,Ohio,Marcus Lee,Contacted,2023-06-04,"Prefers email,
+not phone"
+100143,Ava,Cohen,ava.cohen143@globex.example,Globex Inc,Florida,Dana Whitfield,Contacted,2023-03-27,
+100144,Mia,Smith,mia.smith144@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Customer,2023-09-26,Met at the spring trade show
+100145,Hana,Garcia,hana.garcia145@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Qualified,2024-06-07,"Wants ""annual plan"" pricing"
+100146,Liam,Khan,liam.khan146@initech.example,Initech Ltd,California,Aisha Rahman,New,2023-03-04,
+100147,Priya,Nguyen,priya.nguyen147@stark.example,Stark Inc,Colorado,Aisha Rahman,Unsubscribed,2023-02-11,
+100148,Ivan,Brown,ivan.brown148@hooli.example,Hooli Inc,New York,Sofia Reyes,Unsubscribed,2023-08-17,"Wants ""annual plan"" pricing"
+100149,Hana,Silva,hana.silva149@acme.example,Acme Ltd,Texas,Tom Becker,Unsubscribed,2023-06-05,
+100150,Liam,Lopez,liam.lopez150@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Customer,2023-08-03,"Asked for a quote, call back Friday"
+100151,Priya,Cohen,priya.cohen151@globex.example,Globex LLC,Florida,Sofia Reyes,Unsubscribed,2023-06-23,
+100152,Ivan,Khan,ivan.khan152@northwind.example,Northwind LLC,Illinois,Marcus Lee,Unsubscribed,2023-06-02,
+100153,Hana,Silva,hana.silva153@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Unsubscribed,2024-01-23,"Asked for a quote, call back Friday"
+100154,Liam,Brown,liam.brown154@initech.example,Initech LLC,California,Sofia Reyes,Qualified,2024-01-10,
+100155,Priya,Cohen,priya.cohen155@stark.example,Stark LLC,Colorado,Tom Becker,Customer,2023-11-06,"Asked for a quote, call back Friday"
+100156,Mia,Lopez,mia.lopez156@hooli.example,Hooli Inc,New York,Dana Whitfield,Contacted,2023-11-01,"Wants ""annual plan"" pricing"
+100157,Noah,Cohen,noah.cohen157@acme.example,Acme Ltd,Texas,Sofia Reyes,Customer,2023-03-01,"Asked for a quote, call back Friday"
+100158,Ethan,Lopez,ethan.lopez158@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Qualified,2023-07-14,"Wants ""annual plan"" pricing"
+100159,Priya,Wright,priya.wright159@globex.example,Globex LLC,Florida,Dana Whitfield,New,2023-04-16,
+100160,Ivan,Lopez,ivan.lopez160@northwind.example,Northwind Ltd,Illinois,Tom Becker,Contacted,2023-04-19,Met at the spring trade show
+100161,Hana,Wright,hana.wright161@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Unsubscribed,2023-10-11,
+100162,Diego,Smith,diego.smith162@initech.example,Initech Inc,California,Sofia Reyes,Unsubscribed,2023-10-02,"Prefers email,
+not phone"
+100163,Priya,Nguyen,priya.nguyen163@stark.example,Stark LLC,Colorado,Dana Whitfield,New,2023-05-14,
+100164,Ivan,Khan,ivan.khan164@hooli.example,Hooli Ltd,New York,Sofia Reyes,Contacted,2024-02-05,
+100165,Lena,Cohen,lena.cohen165@acme.example,Acme Inc,Texas,Tom Becker,Qualified,2023-05-08,"Asked for a quote, call back Friday"
+100166,Ethan,Khan,ethan.khan166@wayne.example,Wayne Inc,Ohio,Tom Becker,New,2024-05-09,
+100167,Priya,Garcia,priya.garcia167@globex.example,Globex LLC,Florida,Sofia Reyes,New,2023-05-02,
+100168,Ivan,Smith,ivan.smith168@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Contacted,2023-11-09,
+100169,Hana,Cohen,hana.cohen169@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,New,2023-06-17,"Wants ""annual plan"" pricing"
+100170,Diego,Muller,diego.muller170@initech.example,Initech LLC,California,Aisha Rahman,Unsubscribed,2024-06-22,"Wants ""annual plan"" pricing"
+100171,Ava,Wright,ava.wright171@stark.example,Stark Ltd,Colorado,Marcus Lee,Unsubscribed,2023-12-08,
+100172,Ivan,Khan,ivan.khan172@hooli.example,Hooli Inc,New York,Aisha Rahman,Customer,2023-06-14,
+100173,Hana,Nguyen,hana.nguyen173@acme.example,Acme LLC,Texas,Dana Whitfield,Contacted,2023-06-05,"Wants ""annual plan"" pricing"
+100174,Liam,Khan,liam.khan174@wayne.example,Wayne Inc,Ohio,Marcus Lee,Contacted,2024-05-01,
+100175,Zoe,Silva,zoe.silva175@globex.example,Globex Inc,Florida,Marcus Lee,Contacted,2023-01-26,
+100176,Mia,Lopez,mia.lopez176@northwind.example,Northwind LLC,Illinois,Marcus Lee,New,2024-03-04,"Wants ""annual plan"" pricing"
+100177,Hana,Cohen,hana.cohen177@umbrella.example,Umbrella Inc,Washington,Marcus Lee,Qualified,2023-06-05,"Wants ""annual plan"" pricing"
+100178,Ethan,Brown,ethan.brown178@initech.example,Initech LLC,California,Sofia Reyes,Contacted,2024-06-02,
+100179,Priya,Garcia,priya.garcia179@stark.example,Stark Inc,Colorado,Tom Becker,New,2023-10-05,"Asked for a quote, call back Friday"
+100180,Ivan,Brown,ivan.brown180@hooli.example,Hooli Ltd,New York,Dana Whitfield,Customer,2024-03-08,
+100181,Lena,Garcia,lena.garcia181@acme.example,Acme LLC,Texas,Tom Becker,Qualified,2023-04-10,
+100182,Liam,Muller,liam.muller182@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Unsubscribed,2023-11-23,"Wants ""annual plan"" pricing"
+100183,Priya,Wright,priya.wright183@globex.example,Globex LLC,Florida,Dana Whitfield,Qualified,2023-06-27,"Prefers email,
+not phone"
+100184,Omar,Brown,omar.brown184@northwind.example,Northwind Inc,Illinois,Tom Becker,Unsubscribed,2023-07-24,
+100185,Lena,Wright,lena.wright185@umbrella.example,Umbrella LLC,Washington,Marcus Lee,New,2023-07-11,
+100186,Ethan,Smith,ethan.smith186@initech.example,Initech Ltd,California,Aisha Rahman,Qualified,2023-09-28,
+100187,Priya,Wright,priya.wright187@stark.example,Stark LLC,Colorado,Sofia Reyes,New,2024-06-01,
+100188,Mia,Khan,mia.khan188@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2023-04-11,"Prefers email,
+not phone"
+100189,Hana,Silva,hana.silva189@acme.example,Acme LLC,Texas,Sofia Reyes,Contacted,2023-02-05,"Asked for a quote, call back Friday"
+100190,Diego,Brown,diego.brown190@wayne.example,Wayne LLC,Ohio,Tom Becker,Contacted,2023-11-19,"Wants ""annual plan"" pricing"
+100191,Priya,Cohen,priya.cohen191@globex.example,Globex LLC,Florida,Sofia Reyes,Customer,2023-08-06,"Prefers email,
+not phone"
+100192,Mia,Khan,mia.khan192@northwind.example,Northwind Inc,Illinois,Marcus Lee,New,2024-02-01,Met at the spring trade show
+100193,Noah,Silva,noah.silva193@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Qualified,2024-01-15,"Prefers email,
+not phone"
+100194,Ethan,Muller,ethan.muller194@initech.example,Initech Ltd,California,Sofia Reyes,New,2024-02-03,
+100195,Zoe,Silva,zoe.silva195@stark.example,Stark Ltd,Colorado,Tom Becker,Qualified,2023-09-03,
+100196,Ivan,Muller,ivan.muller196@hooli.example,Hooli LLC,New York,Sofia Reyes,Contacted,2024-02-17,
+100197,Noah,Silva,noah.silva197@acme.example,Acme Ltd,Texas,Aisha Rahman,Contacted,2023-02-01,Met at the spring trade show
+100198,Ethan,Muller,ethan.muller198@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Unsubscribed,2023-11-27,
+100199,Ava,Wright,ava.wright199@globex.example,Globex Ltd,Florida,Marcus Lee,Contacted,2023-04-20,
+100200,Mia,Muller,mia.muller200@northwind.example,Northwind LLC,Illinois,Dana Whitfield,New,2024-02-21,
+100201,Lena,Wright,lena.wright201@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Unsubscribed,2023-03-29,
+100202,Diego,Lopez,diego.lopez202@initech.example,Initech LLC,California,Marcus Lee,Qualified,2023-06-12,"Asked for a quote, call back Friday"
+100203,Zoe,Wright,zoe.wright203@stark.example,Stark Ltd,Colorado,Marcus Lee,Customer,2023-11-30,"Asked for a quote, call back Friday"
+100204,Mia,Muller,mia.muller204@hooli.example,Hooli LLC,New York,Sofia Reyes,Unsubscribed,2024-03-04,
+100205,Hana,Nguyen,hana.nguyen205@acme.example,Acme LLC,Texas,Aisha Rahman,New,2023-01-16,"Prefers email,
+not phone"
+100206,Liam,Khan,liam.khan206@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Contacted,2024-05-09,
+100207,Ava,Wright,ava.wright207@globex.example,Globex LLC,Florida,Aisha Rahman,Unsubscribed,2023-03-31,
+100208,Omar,Smith,omar.smith208@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Customer,2024-04-13,Met at the spring trade show
+100209,Noah,Silva,noah.silva209@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,New,2023-07-15,
+100210,Liam,Lopez,liam.lopez210@initech.example,Initech Inc,California,Tom Becker,Contacted,2023-08-19,
+100211,Ava,Cohen,ava.cohen211@stark.example,Stark Inc,Colorado,Sofia Reyes,Customer,2024-04-10,
+100212,Mia,Khan,mia.khan212@hooli.example,Hooli LLC,New York,Tom Becker,Unsubscribed,2024-06-08,
+100213,Hana,Wright,hana.wright213@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2023-11-20,
+100214,Diego,Muller,diego.muller214@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Qualified,2023-06-16,
+100215,Ava,Silva,ava.silva215@globex.example,Globex LLC,Florida,Dana Whitfield,Customer,2023-08-06,"Asked for a quote, call back Friday"
+100216,Mia,Muller,mia.muller216@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Contacted,2024-02-13,Met at the spring trade show
+100217,Lena,Silva,lena.silva217@umbrella.example,Umbrella Inc,Washington,Tom Becker,Unsubscribed,2023-11-24,"Wants ""annual plan"" pricing"
+100218,Ethan,Lopez,ethan.lopez218@initech.example,Initech Ltd,California,Sofia Reyes,Contacted,2023-10-30,
+100219,Zoe,Silva,zoe.silva219@stark.example,Stark LLC,Colorado,Dana Whitfield,Unsubscribed,2023-12-20,
+100220,Mia,Brown,mia.brown220@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2024-01-16,"Asked for a quote, call back Friday"
+100221,Noah,Silva,noah.silva221@acme.example,Acme Ltd,Texas,Tom Becker,Customer,2023-11-08,Met at the spring trade show
+100222,Ethan,Lopez,ethan.lopez222@wayne.example,Wayne LLC,Ohio,Marcus Lee,Customer,2024-01-26,"Asked for a quote, call back Friday"
+100223,Priya,Nguyen,priya.nguyen223@globex.example,Globex Ltd,Florida,Sofia Reyes,Customer,2023-06-07,"Wants ""annual plan"" pricing"
+100224,Omar,Khan,omar.khan224@northwind.example,Northwind Ltd,Illinois,Tom Becker,Unsubscribed,2023-01-21,
+100225,Lena,Cohen,lena.cohen225@umbrella.example,Umbrella Inc,Washington,Tom Becker,Customer,2024-04-04,"Asked for a quote, call back Friday"
+100226,Diego,Lopez,diego.lopez226@initech.example,Initech LLC,California,Aisha Rahman,New,2024-04-03,
+100227,Ava,Garcia,ava.garcia227@stark.example,Stark Ltd,Colorado,Marcus Lee,Customer,2023-03-19,"Wants ""annual plan"" pricing"
+100228,Omar,Lopez,omar.lopez228@hooli.example,Hooli LLC,New York,Aisha Rahman,Contacted,2023-11-05,"Wants ""annual plan"" pricing"
+100229,Lena,Nguyen,lena.nguyen229@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2023-09-29,"Wants ""annual plan"" pricing"
+100230,Diego,Khan,diego.khan230@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Qualified,2023-02-04,
+100231,Priya,Garcia,priya.garcia231@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2023-11-22,"Asked for a quote, call back Friday"
+100232,Ivan,Khan,ivan.khan232@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Qualified,2023-08-25,
+100233,Lena,Silva,lena.silva233@umbrella.example,Umbrella LLC,Washington,Tom Becker,Unsubscribed,2023-10-23,"Asked for a quote, call back Friday"
+100234,Ethan,Muller,ethan.muller234@initech.example,Initech LLC,California,Aisha Rahman,New,2024-06-18,"Wants ""annual plan"" pricing"
+100235,Ava,Cohen,ava.cohen235@stark.example,Stark Inc,Colorado,Marcus Lee,Qualified,2024-05-24,
+100236,Ivan,Smith,ivan.smith236@hooli.example,Hooli Ltd,New York,Tom Becker,Customer,2023-05-21,"Asked for a quote, call back Friday"
+100237,Noah,Cohen,noah.cohen237@acme.example,Acme Ltd,Texas,Marcus Lee,Qualified,2023-01-28,Met at the spring trade show
+100238,Diego,Muller,diego.muller238@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Contacted,2023-12-05,
+100239,Ava,Cohen,ava.cohen239@globex.example,Globex Inc,Florida,Tom Becker,New,2023-04-20,Met at the spring trade show
+100240,Ivan,Smith,ivan.smith240@northwind.example,Northwind Ltd,Illinois,Tom Becker,Customer,2023-08-25,
+100241,Noah,Nguyen,noah.nguyen241@umbrella.example,Umbrella Inc,Washington,Marcus Lee,New,2023-06-09,Met at the spring trade show
+100242,Ethan,Lopez,ethan.lopez242@initech.example,Initech Ltd,California,Marcus Lee,New,2023-08-07,"Asked for a quote, call back Friday"
+100243,Ava,Wright,ava.wright243@stark.example,Stark Inc,Colorado,Dana Whitfield,Contacted,2023-06-19,Met at the spring trade show
+100244,Ivan,Khan,ivan.khan244@hooli.example,Hooli Ltd,New York,Aisha Rahman,Qualified,2023-11-05,"Asked for a quote, call back Friday"
+100245,Lena,Cohen,lena.cohen245@acme.example,Acme LLC,Texas,Aisha Rahman,Qualified,2023-05-16,
+100246,Diego,Muller,diego.muller246@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Contacted,2023-06-16,"Prefers email,
+not phone"
+100247,Ava,Cohen,ava.cohen247@globex.example,Globex Ltd,Florida,Tom Becker,Unsubscribed,2023-08-22,
+100248,Mia,Brown,mia.brown248@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Unsubscribed,2023-04-27,
+100249,Hana,Garcia,hana.garcia249@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Unsubscribed,2023-12-22,Met at the spring trade show
+100250,Diego,Khan,diego.khan250@initech.example,Initech LLC,California,Aisha Rahman,Contacted,2023-06-28,"Asked for a quote, call back Friday"
+100251,Zoe,Cohen,zoe.cohen251@stark.example,Stark LLC,Colorado,Marcus Lee,Contacted,2024-04-22,"Prefers email,
+not phone"
+100252,Mia,Muller,mia.muller252@hooli.example,Hooli LLC,New York,Sofia Reyes,Contacted,2023-04-07,
+100253,Noah,Cohen,noah.cohen253@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2023-03-17,
+100254,Diego,Smith,diego.smith254@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Unsubscribed,2024-04-19,"Asked for a quote, call back Friday"
+100255,Priya,Wright,priya.wright255@globex.example,Globex Ltd,Florida,Sofia Reyes,New,2023-12-04,
+100256,Omar,Khan,omar.khan256@northwind.example,Northwind Inc,Illinois,Tom Becker,Contacted,2024-03-08,Met at the spring trade show
+100257,Noah,Cohen,noah.cohen257@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Unsubscribed,2023-09-21,"Wants ""annual plan"" pricing"
+100258,Ethan,Muller,ethan.muller258@initech.example,Initech Inc,California,Dana Whitfield,Customer,2023-03-04,
+100259,Zoe,Nguyen,zoe.nguyen259@stark.example,Stark Inc,Colorado,Sofia Reyes,New,2023-08-02,"Wants ""annual plan"" pricing"
+100260,Ivan,Khan,ivan.khan260@hooli.example,Hooli Ltd,New York,Sofia Reyes,Unsubscribed,2023-04-03,"Asked for a quote, call back Friday"
+100261,Hana,Garcia,hana.garcia261@acme.example,Acme Inc,Texas,Sofia Reyes,New,2023-05-08,
+100262,Diego,Smith,diego.smith262@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Unsubscribed,2024-06-22,Met at the spring trade show
+100263,Priya,Garcia,priya.garcia263@globex.example,Globex Ltd,Florida,Aisha Rahman,Contacted,2023-04-04,
+100264,Mia,Brown,mia.brown264@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Contacted,2023-05-29,Met at the spring trade show
+100265,Hana,Cohen,hana.cohen265@umbrella.example,Umbrella LLC,Washington,Marcus Lee,New,2023-05-28,"Wants ""annual plan"" pricing"
+100266,Ethan,Khan,ethan.khan266@initech.example,Initech Ltd,California,Aisha Rahman,Unsubscribed,2024-03-26,"Prefers email,
+not phone"
+100267,Priya,Silva,priya.silva267@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2024-03-09,"Wants ""annual plan"" pricing"
+100268,Omar,Muller,omar.muller268@hooli.example,Hooli Inc,New York,Tom Becker,Contacted,2023-12-03,"Wants ""annual plan"" pricing"
+100269,Lena,Wright,lena.wright269@acme.example,Acme Inc,Texas,Marcus Lee,Unsubscribed,2024-04-12,
+100270,Diego,Lopez,diego.lopez270@wayne.example,Wayne Inc,Ohio,Dana Whitfield,New,2024-04-15,"Wants ""annual plan"" pricing"
+100271,Ava,Nguyen,ava.nguyen271@globex.example,Globex Inc,Florida,Sofia Reyes,New,2023-06-03,"Prefers email,
+not phone"
+100272,Omar,Brown,omar.brown272@northwind.example,Northwind Inc,Illinois,Tom Becker,New,2023-04-03,
+100273,Noah,Silva,noah.silva273@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Contacted,2023-03-25,
+100274,Liam,Muller,liam.muller274@initech.example,Initech LLC,California,Dana Whitfield,Qualified,2023-08-07,
+100275,Zoe,Garcia,zoe.garcia275@stark.example,Stark Ltd,Colorado,Tom Becker,Qualified,2023-08-10,"Asked for a quote, call back Friday"
+100276,Omar,Brown,omar.brown276@hooli.example,Hooli Ltd,New York,Aisha Rahman,Unsubscribed,2023-05-17,
+100277,Noah,Silva,noah.silva277@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2023-11-24,Met at the spring trade show
+100278,Diego,Brown,diego.brown278@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Unsubscribed,2023-07-30,Met at the spring trade show
+100279,Priya,Cohen,priya.cohen279@globex.example,Globex Ltd,Florida,Marcus Lee,Contacted,2024-02-02,
+100280,Mia,Muller,mia.muller280@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,Contacted,2023-12-11,
+100281,Noah,Cohen,noah.cohen281@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Unsubscribed,2023-10-03,"Asked for a quote, call back Friday"
+100282,Ethan,Lopez,ethan.lopez282@initech.example,Initech Ltd,California,Tom Becker,Contacted,2023-11-23,
+100283,Ava,Cohen,ava.cohen283@stark.example,Stark LLC,Colorado,Sofia Reyes,Customer,2024-05-24,
+100284,Ivan,Brown,ivan.brown284@hooli.example,Hooli LLC,New York,Tom Becker,Qualified,2024-03-16,
+100285,Lena,Silva,lena.silva285@acme.example,Acme Inc,Texas,Tom Becker,Customer,2023-11-04,
+100286,Liam,Muller,liam.muller286@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Customer,2023-11-23,
+100287,Priya,Wright,priya.wright287@globex.example,Globex Inc,Florida,Dana Whitfield,Contacted,2023-01-14,
+100288,Omar,Khan,omar.khan288@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Unsubscribed,2023-07-24,
+100289,Noah,Silva,noah.silva289@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Customer,2024-03-07,
+100290,Liam,Brown,liam.brown290@initech.example,Initech Inc,California,Sofia Reyes,Contacted,2024-01-22,"Asked for a quote, call back Friday"
+100291,Priya,Cohen,priya.cohen291@stark.example,Stark Ltd,Colorado,Aisha Rahman,New,2023-09-27,"Asked for a quote, call back Friday"
+100292,Ivan,Lopez,ivan.lopez292@hooli.example,Hooli LLC,New York,Aisha Rahman,Contacted,2023-06-06,"Wants ""annual plan"" pricing"
+100293,Noah,Wright,noah.wright293@acme.example,Acme Inc,Texas,Dana Whitfield,Contacted,2024-05-30,Met at the spring trade show
+100294,Ethan,Khan,ethan.khan294@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Unsubscribed,2023-05-15,"Asked for a quote, call back Friday"
+100295,Zoe,Nguyen,zoe.nguyen295@globex.example,Globex Inc,Florida,Dana Whitfield,Customer,2024-03-05,Met at the spring trade show
+100296,Omar,Khan,omar.khan296@northwind.example,Northwind Inc,Illinois,Aisha Rahman,New,2023-12-11,Met at the spring trade show
+100297,Lena,Nguyen,lena.nguyen297@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Unsubscribed,2024-03-19,Met at the spring trade show
+100298,Liam,Lopez,liam.lopez298@initech.example,Initech LLC,California,Tom Becker,New,2023-02-12,"Asked for a quote, call back Friday"
+100299,Zoe,Nguyen,zoe.nguyen299@stark.example,Stark LLC,Colorado,Sofia Reyes,Customer,2023-06-15,"Prefers email,
+not phone"
+100300,Mia,Brown,mia.brown300@hooli.example,Hooli LLC,New York,Marcus Lee,Qualified,2023-10-12,"Asked for a quote, call back Friday"
+100301,Noah,Nguyen,noah.nguyen301@acme.example,Acme Inc,Texas,Aisha Rahman,Contacted,2023-01-12,"Wants ""annual plan"" pricing"
+100302,Ethan,Khan,ethan.khan302@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Contacted,2023-04-09,
+100303,Zoe,Wright,zoe.wright303@globex.example,Globex Inc,Florida,Sofia Reyes,Qualified,2023-10-09,"Prefers email,
+not phone"
+100304,Ivan,Smith,ivan.smith304@northwind.example,Northwind Inc,Illinois,Marcus Lee,Qualified,2023-05-13,
+100305,Lena,Wright,lena.wright305@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Qualified,2023-07-31,
+100306,Liam,Brown,liam.brown306@initech.example,Initech Ltd,California,Marcus Lee,Qualified,2023-05-31,
+100307,Priya,Cohen,priya.cohen307@stark.example,Stark Ltd,Colorado,Marcus Lee,Unsubscribed,2023-07-01,"Wants ""annual plan"" pricing"
+100308,Omar,Brown,omar.brown308@hooli.example,Hooli LLC,New York,Sofia Reyes,New,2024-01-04,
+100309,Hana,Garcia,hana.garcia309@acme.example,Acme Ltd,Texas,Aisha Rahman,Unsubscribed,2023-01-12,"Wants ""annual plan"" pricing"
+100310,Ethan,Khan,ethan.khan310@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Customer,2024-04-23,
+100311,Priya,Wright,priya.wright311@globex.example,Globex Ltd,Florida,Dana Whitfield,Qualified,2024-05-04,
+100312,Mia,Brown,mia.brown312@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Qualified,2024-04-01,
+100313,Hana,Garcia,hana.garcia313@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,Contacted,2024-01-11,"Asked for a quote, call back Friday"
+100314,Ethan,Smith,ethan.smith314@initech.example,Initech Ltd,California,Tom Becker,Qualified,2023-07-18,
+100315,Priya,Silva,priya.silva315@stark.example,Stark LLC,Colorado,Dana Whitfield,Qualified,2024-05-04,
+100316,Omar,Muller,omar.muller316@hooli.example,Hooli Ltd,New York,Sofia Reyes,Contacted,2023-05-25,
+100317,Hana,Cohen,hana.cohen317@acme.example,Acme Ltd,Texas,Tom Becker,Qualified,2023-06-01,"Prefers email,
+not phone"
+100318,Diego,Muller,diego.muller318@wayne.example,Wayne LLC,Ohio,Marcus Lee,Qualified,2024-06-22,"Prefers email,
+not phone"
+100319,Priya,Cohen,priya.cohen319@globex.example,Globex Ltd,Florida,Dana Whitfield,Contacted,2024-03-17,"Asked for a quote, call back Friday"
+100320,Mia,Khan,mia.khan320@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,New,2023-02-02,"Prefers email,
+not phone"
+100321,Noah,Garcia,noah.garcia321@umbrella.example,Umbrella Inc,Washington,Marcus Lee,Customer,2023-02-09,
+100322,Diego,Muller,diego.muller322@initech.example,Initech Ltd,California,Marcus Lee,Customer,2023-06-16,"Prefers email,
+not phone"
+100323,Zoe,Nguyen,zoe.nguyen323@stark.example,Stark Inc,Colorado,Sofia Reyes,Unsubscribed,2023-05-14,
+100324,Omar,Lopez,omar.lopez324@hooli.example,Hooli Ltd,New York,Tom Becker,Unsubscribed,2023-05-13,
+100325,Hana,Silva,hana.silva325@acme.example,Acme LLC,Texas,Tom Becker,New,2023-05-12,Met at the spring trade show
+100326,Diego,Smith,diego.smith326@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2023-09-28,"Prefers email,
+not phone"
+100327,Zoe,Garcia,zoe.garcia327@globex.example,Globex LLC,Florida,Marcus Lee,Unsubscribed,2024-05-12,Met at the spring trade show
+100328,Ivan,Brown,ivan.brown328@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Unsubscribed,2024-06-04,"Prefers email,
+not phone"
+100329,Hana,Silva,hana.silva329@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Contacted,2023-07-07,"Wants ""annual plan"" pricing"
+100330,Diego,Khan,diego.khan330@initech.example,Initech Ltd,California,Dana Whitfield,New,2023-01-11,"Asked for a quote, call back Friday"
+100331,Ava,Nguyen,ava.nguyen331@stark.example,Stark Ltd,Colorado,Tom Becker,Customer,2023-07-05,"Asked for a quote, call back Friday"
+100332,Omar,Brown,omar.brown332@hooli.example,Hooli Inc,New York,Marcus Lee,Qualified,2023-04-19,
+100333,Noah,Wright,noah.wright333@acme.example,Acme LLC,Texas,Marcus Lee,Contacted,2023-02-17,"Wants ""annual plan"" pricing"
+100334,Ethan,Muller,ethan.muller334@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Customer,2024-03-02,
+100335,Priya,Garcia,priya.garcia335@globex.example,Globex Inc,Florida,Sofia Reyes,New,2024-02-06,Met at the spring trade show
+100336,Ivan,Smith,ivan.smith336@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Qualified,2023-04-23,
+100337,Noah,Garcia,noah.garcia337@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Qualified,2023-08-16,"Wants ""annual plan"" pricing"
+100338,Ethan,Smith,ethan.smith338@initech.example,Initech Ltd,California,Marcus Lee,Contacted,2023-04-21,"Prefers email,
+not phone"
+100339,Ava,Cohen,ava.cohen339@stark.example,Stark Inc,Colorado,Aisha Rahman,New,2023-12-04,
+100340,Omar,Khan,omar.khan340@hooli.example,Hooli Inc,New York,Aisha Rahman,Customer,2023-10-20,
+100341,Lena,Garcia,lena.garcia341@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2024-04-20,
+100342,Ethan,Brown,ethan.brown342@wayne.example,Wayne Inc,Ohio,Tom Becker,New,2023-02-24,
+100343,Priya,Silva,priya.silva343@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2024-03-21,"Asked for a quote, call back Friday"
+100344,Mia,Lopez,mia.lopez344@northwind.example,Northwind Inc,Illinois,Aisha Rahman,New,2023-04-07,"Asked for a quote, call back Friday"
+100345,Hana,Silva,hana.silva345@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Contacted,2023-08-16,
+100346,Diego,Lopez,diego.lopez346@initech.example,Initech Ltd,California,Tom Becker,Qualified,2024-05-21,
+100347,Priya,Garcia,priya.garcia347@stark.example,Stark LLC,Colorado,Sofia Reyes,Unsubscribed,2023-09-19,"Asked for a quote, call back Friday"
+100348,Omar,Muller,omar.muller348@hooli.example,Hooli LLC,New York,Tom Becker,Unsubscribed,2024-05-07,Met at the spring trade show
+100349,Hana,Cohen,hana.cohen349@acme.example,Acme Ltd,Texas,Dana Whitfield,Customer,2023-01-04,
+100350,Liam,Brown,liam.brown350@wayne.example,Wayne LLC,Ohio,Tom Becker,Unsubscribed,2023-08-11,"Prefers email,
+not phone"
+100351,Ava,Garcia,ava.garcia351@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2023-11-26,Met at the spring trade show
+100352,Omar,Lopez,omar.lopez352@northwind.example,Northwind Ltd,Illinois,Tom Becker,New,2023-07-16,"Asked for a quote, call back Friday"
+100353,Lena,Silva,lena.silva353@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Contacted,2023-06-01,"Asked for a quote, call back Friday"
+100354,Liam,Brown,liam.brown354@initech.example,Initech LLC,California,Marcus Lee,New,2023-09-04,"Asked for a quote, call back Friday"
+100355,Ava,Silva,ava.silva355@stark.example,Stark Inc,Colorado,Aisha Rahman,Customer,2023-04-20,Met at the spring trade show
+100356,Mia,Brown,mia.brown356@hooli.example,Hooli Ltd,New York,Marcus Lee,Customer,2023-10-04,"Prefers email,
+not phone"
+100357,Lena,Silva,lena.silva357@acme.example,Acme Ltd,Texas,Marcus Lee,Customer,2024-01-23,"Asked for a quote, call back Friday"
+100358,Liam,Smith,liam.smith358@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Unsubscribed,2023-10-22,
+100359,Priya,Wright,priya.wright359@globex.example,Globex Ltd,Florida,Tom Becker,Contacted,2023-11-06,
+100360,Omar,Lopez,omar.lopez360@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Qualified,2023-09-22,Met at the spring trade show
+100361,Noah,Nguyen,noah.nguyen361@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Unsubscribed,2023-10-19,
+100362,Liam,Smith,liam.smith362@initech.example,Initech Inc,California,Marcus Lee,Unsubscribed,2023-08-19,
+100363,Ava,Wright,ava.wright363@stark.example,Stark LLC,Colorado,Marcus Lee,Customer,2024-02-02,"Asked for a quote, call back Friday"
+100364,Omar,Lopez,omar.lopez364@hooli.example,Hooli Ltd,New York,Tom Becker,Qualified,2023-09-06,"Wants ""annual plan"" pricing"
+100365,Lena,Silva,lena.silva365@acme.example,Acme Inc,Texas,Marcus Lee,Qualified,2023-12-30,"Asked for a quote, call back Friday"
+100366,Liam,Smith,liam.smith366@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Qualified,2023-11-23,
+100367,Zoe,Garcia,zoe.garcia367@globex.example,Globex Ltd,Florida,Marcus Lee,Qualified,2023-12-04,
+100368,Ivan,Brown,ivan.brown368@northwind.example,Northwind Inc,Illinois,Tom Becker,Unsubscribed,2024-06-12,"Prefers email,
+not phone"
+100369,Lena,Garcia,lena.garcia369@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,New,2023-01-24,
+100370,Diego,Muller,diego.muller370@initech.example,Initech LLC,California,Sofia Reyes,Unsubscribed,2024-01-14,
+100371,Ava,Wright,ava.wright371@stark.example,Stark LLC,Colorado,Aisha Rahman,New,2023-11-18,"Wants ""annual plan"" pricing"
+100372,Mia,Brown,mia.brown372@hooli.example,Hooli LLC,New York,Marcus Lee,Unsubscribed,2024-03-12,"Prefers email,
+not phone"
+100373,Noah,Cohen,noah.cohen373@acme.example,Acme LLC,Texas,Dana Whitfield,Qualified,2023-06-21,
+100374,Diego,Lopez,diego.lopez374@wayne.example,Wayne LLC,Ohio,Marcus Lee,Qualified,2023-06-24,"Asked for a quote, call back Friday"
+100375,Priya,Nguyen,priya.nguyen375@globex.example,Globex Inc,Florida,Tom Becker,Qualified,2023-10-01,"Wants ""annual plan"" pricing"
+100376,Omar,Brown,omar.brown376@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Contacted,2023-07-04,
+100377,Noah,Cohen,noah.cohen377@umbrella.example,Umbrella Inc,Washington,Marcus Lee,Qualified,2023-08-20,Met at the spring trade show
+100378,Diego,Muller,diego.muller378@initech.example,Initech Ltd,California,Marcus Lee,Contacted,2024-03-22,
+100379,Priya,Cohen,priya.cohen379@stark.example,Stark LLC,Colorado,Dana Whitfield,Qualified,2024-04-22,"Wants ""annual plan"" pricing"
+100380,Mia,Brown,mia.brown380@hooli.example,Hooli Inc,New York,Tom Becker,Unsubscribed,2023-08-21,"Asked for a quote, call back Friday"
+100381,Hana,Silva,hana.silva381@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2024-05-22,
+100382,Liam,Brown,liam.brown382@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Contacted,2023-04-09,"Asked for a quote, call back Friday"
+100383,Ava,Cohen,ava.cohen383@globex.example,Globex LLC,Florida,Marcus Lee,Customer,2023-01-06,Met at the spring trade show
+100384,Ivan,Khan,ivan.khan384@northwind.example,Northwind Ltd,Illinois,Marcus Lee,New,2024-04-29,"Asked for a quote, call back Friday"
+100385,Lena,Cohen,lena.cohen385@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Contacted,2023-07-03,
+100386,Diego,Brown,diego.brown386@initech.example,Initech Ltd,California,Tom Becker,New,2023-09-20,Met at the spring trade show
+100387,Ava,Cohen,ava.cohen387@stark.example,Stark LLC,Colorado,Marcus Lee,Customer,2023-08-22,"Prefers email,
+not phone"
+100388,Mia,Smith,mia.smith388@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2023-03-18,Met at the spring trade show
+100389,Hana,Garcia,hana.garcia389@acme.example,Acme LLC,Texas,Tom Becker,Customer,2024-04-20,"Wants ""annual plan"" pricing"
+100390,Liam,Muller,liam.muller390@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Unsubscribed,2023-01-11,Met at the spring trade show
+100391,Priya,Cohen,priya.cohen391@globex.example,Globex Ltd,Florida,Tom Becker,Contacted,2024-05-04,
+100392,Mia,Muller,mia.muller392@northwind.example,Northwind LLC,Illinois,Marcus Lee,Unsubscribed,2023-08-01,
+100393,Noah,Wright,noah.wright393@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Qualified,2023-01-24,"Wants ""annual plan"" pricing"
+100394,Ethan,Smith,ethan.smith394@initech.example,Initech Inc,California,Dana Whitfield,New,2024-06-14,
+100395,Zoe,Nguyen,zoe.nguyen395@stark.example,Stark Ltd,Colorado,Tom Becker,Contacted,2023-10-01,Met at the spring trade show
+100396,Mia,Muller,mia.muller396@hooli.example,Hooli LLC,New York,Marcus Lee,Qualified,2024-01-16,"Prefers email,
+not phone"
+100397,Hana,Nguyen,hana.nguyen397@acme.example,Acme Inc,Texas,Dana Whitfield,Qualified,2024-03-31,
+100398,Liam,Brown,liam.brown398@wayne.example,Wayne Inc,Ohio,Aisha Rahman,Unsubscribed,2024-05-29,Met at the spring trade show
+100399,Priya,Garcia,priya.garcia399@globex.example,Globex Ltd,Florida,Marcus Lee,Unsubscribed,2023-10-29,
+100400,Mia,Smith,mia.smith400@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,New,2024-04-01,
+100401,Noah,Cohen,noah.cohen401@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Qualified,2023-01-12,
+100402,Liam,Smith,liam.smith402@initech.example,Initech Inc,California,Tom Becker,Customer,2023-04-13,Met at the spring trade show
+100403,Priya,Cohen,priya.cohen403@stark.example,Stark Inc,Colorado,Aisha Rahman,Unsubscribed,2024-05-08,
+100404,Mia,Lopez,mia.lopez404@hooli.example,Hooli Ltd,New York,Sofia Reyes,Customer,2023-11-29,
+100405,Noah,Silva,noah.silva405@acme.example,Acme Inc,Texas,Dana Whitfield,Customer,2023-09-25,"Prefers email,
+not phone"
+100406,Diego,Khan,diego.khan406@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Customer,2023-10-14,Met at the spring trade show
+100407,Zoe,Nguyen,zoe.nguyen407@globex.example,Globex Inc,Florida,Marcus Lee,New,2023-10-17,"Asked for a quote, call back Friday"
+100408,Mia,Muller,mia.muller408@northwind.example,Northwind LLC,Illinois,Sofia Reyes,New,2023-05-29,
+100409,Noah,Nguyen,noah.nguyen409@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Unsubscribed,2023-10-27,"Wants ""annual plan"" pricing"
+100410,Ethan,Lopez,ethan.lopez410@initech.example,Initech LLC,California,Tom Becker,Customer,2024-04-19,"Prefers email,
+not phone"
+100411,Zoe,Nguyen,zoe.nguyen411@stark.example,Stark Inc,Colorado,Sofia Reyes,Customer,2024-03-13,
+100412,Ivan,Brown,ivan.brown412@hooli.example,Hooli LLC,New York,Aisha Rahman,Unsubscribed,2023-10-04,"Wants ""annual plan"" pricing"
+100413,Noah,Cohen,noah.cohen413@acme.example,Acme Inc,Texas,Dana Whitfield,Unsubscribed,2023-09-01,"Prefers email,
+not phone"
+100414,Ethan,Khan,ethan.khan414@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Customer,2023-09-16,"Prefers email,
+not phone"
+100415,Priya,Nguyen,priya.nguyen415@globex.example,Globex Inc,Florida,Aisha Rahman,Contacted,2023-04-12,
+100416,Ivan,Smith,ivan.smith416@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Contacted,2023-02-02,
+100417,Hana,Silva,hana.silva417@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Qualified,2023-11-04,"Asked for a quote, call back Friday"
+100418,Ethan,Khan,ethan.khan418@initech.example,Initech LLC,California,Marcus Lee,New,2023-04-21,
+100419,Priya,Wright,priya.wright419@stark.example,Stark LLC,Colorado,Tom Becker,Customer,2023-04-24,"Wants ""annual plan"" pricing"
+100420,Mia,Smith,mia.smith420@hooli.example,Hooli Ltd,New York,Marcus Lee,Contacted,2024-02-25,Met at the spring trade show
+100421,Hana,Silva,hana.silva421@acme.example,Acme Ltd,Texas,Tom Becker,Contacted,2024-06-15,"Wants ""annual plan"" pricing"
+100422,Diego,Smith,diego.smith422@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Contacted,2023-10-14,
+100423,Zoe,Silva,zoe.silva423@globex.example,Globex Inc,Florida,Sofia Reyes,New,2024-05-16,
+100424,Ivan,Khan,ivan.khan424@northwind.example,Northwind LLC,Illinois,Sofia Reyes,New,2023-12-19,
+100425,Noah,Cohen,noah.cohen425@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Contacted,2023-01-20,Met at the spring trade show
+100426,Ethan,Lopez,ethan.lopez426@initech.example,Initech LLC,California,Marcus Lee,Qualified,2023-03-08,
+100427,Zoe,Silva,zoe.silva427@stark.example,Stark Inc,Colorado,Aisha Rahman,Unsubscribed,2023-11-26,"Wants ""annual plan"" pricing"
+100428,Omar,Brown,omar.brown428@hooli.example,Hooli Inc,New York,Sofia Reyes,Contacted,2023-04-19,
+100429,Lena,Nguyen,lena.nguyen429@acme.example,Acme Inc,Texas,Marcus Lee,New,2023-03-09,Met at the spring trade show
+100430,Diego,Khan,diego.khan430@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Qualified,2023-05-31,
+100431,Ava,Nguyen,ava.nguyen431@globex.example,Globex Inc,Florida,Marcus Lee,Contacted,2023-12-12,
+100432,Ivan,Lopez,ivan.lopez432@northwind.example,Northwind Inc,Illinois,Marcus Lee,Contacted,2023-04-11,Met at the spring trade show
+100433,Hana,Wright,hana.wright433@umbrella.example,Umbrella Inc,Washington,Tom Becker,Contacted,2023-07-15,Met at the spring trade show
+100434,Liam,Lopez,liam.lopez434@initech.example,Initech Inc,California,Marcus Lee,New,2024-01-22,"Prefers email,
+not phone"
+100435,Priya,Wright,priya.wright435@stark.example,Stark Ltd,Colorado,Aisha Rahman,New,2023-04-04,Met at the spring trade show
+100436,Ivan,Muller,ivan.muller436@hooli.example,Hooli LLC,New York,Dana Whitfield,Contacted,2023-03-02,
+100437,Lena,Silva,lena.silva437@acme.example,Acme Ltd,Texas,Dana Whitfield,New,2024-02-08,"Wants ""annual plan"" pricing"
+100438,Liam,Muller,liam.muller438@wayne.example,Wayne LLC,Ohio,Marcus Lee,Customer,2023-05-15,"Wants ""annual plan"" pricing"
+100439,Priya,Cohen,priya.cohen439@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2023-09-23,
+100440,Ivan,Smith,ivan.smith440@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Qualified,2023-08-17,"Asked for a quote, call back Friday"
+100441,Hana,Garcia,hana.garcia441@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Qualified,2023-01-16,
+100442,Ethan,Brown,ethan.brown442@initech.example,Initech LLC,California,Sofia Reyes,Contacted,2024-04-03,Met at the spring trade show
+100443,Priya,Nguyen,priya.nguyen443@stark.example,Stark LLC,Colorado,Tom Becker,Contacted,2023-11-22,Met at the spring trade show
+100444,Omar,Brown,omar.brown444@hooli.example,Hooli Ltd,New York,Tom Becker,New,2023-03-22,"Asked for a quote, call back Friday"
+100445,Hana,Wright,hana.wright445@acme.example,Acme Inc,Texas,Tom Becker,Contacted,2024-03-03,"Prefers email,
+not phone"
+100446,Liam,Lopez,liam.lopez446@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Qualified,2023-11-15,"Prefers email,
+not phone"
+100447,Ava,Nguyen,ava.nguyen447@globex.example,Globex Inc,Florida,Sofia Reyes,New,2023-11-18,
+100448,Ivan,Brown,ivan.brown448@northwind.example,Northwind Inc,Illinois,Marcus Lee,Contacted,2023-07-04,
+100449,Hana,Wright,hana.wright449@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Qualified,2023-02-21,
+100450,Ethan,Lopez,ethan.lopez450@initech.example,Initech Inc,California,Sofia Reyes,New,2023-09-08,Met at the spring trade show
+100451,Zoe,Wright,zoe.wright451@stark.example,Stark Inc,Colorado,Sofia Reyes,Unsubscribed,2023-01-10,
+100452,Omar,Brown,omar.brown452@hooli.example,Hooli LLC,New York,Dana Whitfield,Qualified,2023-07-16,"Prefers email,
+not phone"
+100453,Noah,Wright,noah.wright453@acme.example,Acme Ltd,Texas,Dana Whitfield,Unsubscribed,2023-06-17,Met at the spring trade show
+100454,Liam,Lopez,liam.lopez454@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Unsubscribed,2024-05-29,
+100455,Priya,Cohen,priya.cohen455@globex.example,Globex Ltd,Florida,Aisha Rahman,New,2023-04-28,"Prefers email,
+not phone"
+100456,Mia,Smith,mia.smith456@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,Qualified,2023-01-25,"Prefers email,
+not phone"
+100457,Hana,Wright,hana.wright457@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,New,2023-05-04,
+100458,Diego,Muller,diego.muller458@initech.example,Initech LLC,California,Dana Whitfield,Qualified,2024-02-23,
+100459,Ava,Silva,ava.silva459@stark.example,Stark LLC,Colorado,Marcus Lee,Unsubscribed,2023-02-03,
+100460,Mia,Smith,mia.smith460@hooli.example,Hooli Inc,New York,Aisha Rahman,New,2023-05-09,"Asked for a quote, call back Friday"
+100461,Lena,Cohen,lena.cohen461@acme.example,Acme Ltd,Texas,Sofia Reyes,Qualified,2023-12-14,
+100462,Ethan,Smith,ethan.smith462@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Unsubscribed,2023-03-20,
+100463,Priya,Wright,priya.wright463@globex.example,Globex Inc,Florida,Marcus Lee,New,2023-07-29,"Prefers email,
+not phone"
+100464,Ivan,Lopez,ivan.lopez464@northwind.example,Northwind LLC,Illinois,Dana Whitfield,New,2023-06-18,
+100465,Hana,Garcia,hana.garcia465@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Customer,2023-04-06,
+100466,Liam,Lopez,liam.lopez466@initech.example,Initech Inc,California,Marcus Lee,Customer,2023-02-16,Met at the spring trade show
+100467,Zoe,Silva,zoe.silva467@stark.example,Stark Inc,Colorado,Dana Whitfield,Contacted,2023-01-18,"Prefers email,
+not phone"
+100468,Ivan,Khan,ivan.khan468@hooli.example,Hooli LLC,New York,Dana Whitfield,Contacted,2023-09-06,
+100469,Hana,Wright,hana.wright469@acme.example,Acme LLC,Texas,Tom Becker,Unsubscribed,2024-01-31,
+100470,Diego,Muller,diego.muller470@wayne.example,Wayne Inc,Ohio,Aisha Rahman,New,2023-03-12,
+100471,Ava,Silva,ava.silva471@globex.example,Globex LLC,Florida,Marcus Lee,Contacted,2024-03-09,
+100472,Ivan,Brown,ivan.brown472@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Qualified,2024-02-09,"Asked for a quote, call back Friday"
+100473,Hana,Garcia,hana.garcia473@umbrella.example,Umbrella Ltd,Washington,Tom Becker,New,2023-11-28,
+100474,Diego,Brown,diego.brown474@initech.example,Initech Inc,California,Aisha Rahman,Unsubscribed,2024-06-06,"Asked for a quote, call back Friday"
+100475,Ava,Silva,ava.silva475@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2024-03-17,
+100476,Ivan,Khan,ivan.khan476@hooli.example,Hooli Inc,New York,Tom Becker,Unsubscribed,2023-04-19,"Prefers email,
+not phone"
+100477,Noah,Silva,noah.silva477@acme.example,Acme LLC,Texas,Tom Becker,Customer,2023-03-01,
+100478,Ethan,Muller,ethan.muller478@wayne.example,Wayne Inc,Ohio,Aisha Rahman,Qualified,2023-12-13,"Wants ""annual plan"" pricing"
+100479,Priya,Silva,priya.silva479@globex.example,Globex Inc,Florida,Tom Becker,Unsubscribed,2024-01-05,"Wants ""annual plan"" pricing"
+100480,Mia,Lopez,mia.lopez480@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Unsubscribed,2023-11-21,
+100481,Noah,Garcia,noah.garcia481@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,New,2024-04-12,Met at the spring trade show
+100482,Diego,Smith,diego.smith482@initech.example,Initech Inc,California,Dana Whitfield,Customer,2023-11-19,"Asked for a quote, call back Friday"
+100483,Ava,Wright,ava.wright483@stark.example,Stark Ltd,Colorado,Tom Becker,Contacted,2023-03-07,
+100484,Mia,Khan,mia.khan484@hooli.example,Hooli Inc,New York,Dana Whitfield,Customer,2024-06-20,"Asked for a quote, call back Friday"
+100485,Noah,Wright,noah.wright485@acme.example,Acme Inc,Texas,Aisha Rahman,Customer,2023-04-02,
+100486,Liam,Khan,liam.khan486@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Contacted,2024-01-18,Met at the spring trade show
+100487,Ava,Wright,ava.wright487@globex.example,Globex Ltd,Florida,Marcus Lee,Qualified,2023-04-20,"Prefers email,
+not phone"
+100488,Mia,Smith,mia.smith488@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Unsubscribed,2023-03-22,Met at the spring trade show
+100489,Hana,Wright,hana.wright489@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Unsubscribed,2023-03-21,"Wants ""annual plan"" pricing"
+100490,Liam,Muller,liam.muller490@initech.example,Initech LLC,California,Tom Becker,New,2024-05-01,Met at the spring trade show
+100491,Priya,Cohen,priya.cohen491@stark.example,Stark LLC,Colorado,Tom Becker,Qualified,2024-05-28,
+100492,Omar,Khan,omar.khan492@hooli.example,Hooli Inc,New York,Dana Whitfield,Unsubscribed,2023-10-16,
+100493,Lena,Silva,lena.silva493@acme.example,Acme LLC,Texas,Dana Whitfield,New,2024-01-15,"Prefers email,
+not phone"
+100494,Liam,Smith,liam.smith494@wayne.example,Wayne LLC,Ohio,Marcus Lee,New,2024-05-29,"Prefers email,
+not phone"
+100495,Zoe,Garcia,zoe.garcia495@globex.example,Globex Ltd,Florida,Tom Becker,New,2023-01-22,
+100496,Mia,Muller,mia.muller496@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Qualified,2023-07-04,
+100497,Hana,Wright,hana.wright497@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,Unsubscribed,2023-02-25,
+100498,Liam,Muller,liam.muller498@initech.example,Initech Inc,California,Tom Becker,New,2024-04-15,
+100499,Ava,Silva,ava.silva499@stark.example,Stark LLC,Colorado,Aisha Rahman,New,2023-02-11,"Wants ""annual plan"" pricing"
+100500,Mia,Muller,mia.muller500@hooli.example,Hooli Ltd,New York,Aisha Rahman,Qualified,2024-06-12,"Wants ""annual plan"" pricing"
+100501,Lena,Wright,lena.wright501@acme.example,Acme Ltd,Texas,Sofia Reyes,Contacted,2023-10-31,
+100502,Ethan,Brown,ethan.brown502@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2023-12-21,
+100503,Zoe,Silva,zoe.silva503@globex.example,Globex Ltd,Florida,Dana Whitfield,New,2023-06-27,
+100504,Omar,Lopez,omar.lopez504@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Unsubscribed,2024-04-17,
+100505,Noah,Silva,noah.silva505@umbrella.example,Umbrella LLC,Washington,Tom Becker,Qualified,2024-04-24,
+100506,Liam,Muller,liam.muller506@initech.example,Initech Inc,California,Sofia Reyes,New,2024-03-06,
+100507,Zoe,Garcia,zoe.garcia507@stark.example,Stark LLC,Colorado,Tom Becker,New,2023-04-24,
+100508,Mia,Brown,mia.brown508@hooli.example,Hooli LLC,New York,Marcus Lee,New,2024-03-24,"Prefers email,
+not phone"
+100509,Noah,Cohen,noah.cohen509@acme.example,Acme Ltd,Texas,Marcus Lee,New,2023-11-08,
+100510,Ethan,Brown,ethan.brown510@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Contacted,2024-04-19,"Prefers email,
+not phone"
+100511,Priya,Silva,priya.silva511@globex.example,Globex LLC,Florida,Tom Becker,Contacted,2024-02-10,"Asked for a quote, call back Friday"
+100512,Ivan,Muller,ivan.muller512@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,Unsubscribed,2023-02-06,"Prefers email,
+not phone"
+100513,Lena,Wright,lena.wright513@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Contacted,2023-02-09,"Asked for a quote, call back Friday"
+100514,Ethan,Muller,ethan.muller514@initech.example,Initech LLC,California,Aisha Rahman,Contacted,2024-06-14,Met at the spring trade show
+100515,Ava,Garcia,ava.garcia515@stark.example,Stark LLC,Colorado,Dana Whitfield,Contacted,2024-06-21,
+100516,Mia,Brown,mia.brown516@hooli.example,Hooli Ltd,New York,Marcus Lee,Contacted,2024-05-11,
+100517,Hana,Nguyen,hana.nguyen517@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2024-02-16,"Wants ""annual plan"" pricing"
+100518,Liam,Smith,liam.smith518@wayne.example,Wayne Inc,Ohio,Marcus Lee,Customer,2023-12-05,Met at the spring trade show
+100519,Zoe,Cohen,zoe.cohen519@globex.example,Globex Ltd,Florida,Aisha Rahman,New,2023-01-14,
+100520,Omar,Muller,omar.muller520@northwind.example,Northwind LLC,Illinois,Marcus Lee,Unsubscribed,2023-09-18,Met at the spring trade show
+100521,Lena,Garcia,lena.garcia521@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Customer,2023-03-13,"Prefers email,
+not phone"
+100522,Ethan,Smith,ethan.smith522@initech.example,Initech LLC,California,Sofia Reyes,New,2024-05-29,"Asked for a quote, call back Friday"
+100523,Zoe,Nguyen,zoe.nguyen523@stark.example,Stark Ltd,Colorado,Sofia Reyes,New,2023-08-18,Met at the spring trade show
+100524,Omar,Brown,omar.brown524@hooli.example,Hooli Inc,New York,Sofia Reyes,Qualified,2023-10-24,Met at the spring trade show
+100525,Noah,Wright,noah.wright525@acme.example,Acme LLC,Texas,Sofia Reyes,Customer,2023-02-05,
+100526,Ethan,Smith,ethan.smith526@wayne.example,Wayne Inc,Ohio,Marcus Lee,Customer,2023-04-29,"Asked for a quote, call back Friday"
+100527,Zoe,Nguyen,zoe.nguyen527@globex.example,Globex Ltd,Florida,Marcus Lee,Qualified,2024-01-01,
+100528,Mia,Lopez,mia.lopez528@northwind.example,Northwind Inc,Illinois,Marcus Lee,Qualified,2023-01-25,
+100529,Noah,Nguyen,noah.nguyen529@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Unsubscribed,2023-06-21,"Wants ""annual plan"" pricing"
+100530,Ethan,Smith,ethan.smith530@initech.example,Initech LLC,California,Aisha Rahman,New,2023-08-07,"Asked for a quote, call back Friday"
+100531,Zoe,Garcia,zoe.garcia531@stark.example,Stark LLC,Colorado,Aisha Rahman,New,2024-06-01,
+100532,Mia,Muller,mia.muller532@hooli.example,Hooli Inc,New York,Marcus Lee,New,2023-06-02,"Wants ""annual plan"" pricing"
+100533,Hana,Nguyen,hana.nguyen533@acme.example,Acme Inc,Texas,Tom Becker,Customer,2023-05-08,"Wants ""annual plan"" pricing"
+100534,Liam,Khan,liam.khan534@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Contacted,2024-04-07,"Prefers email,
+not phone"
+100535,Zoe,Cohen,zoe.cohen535@globex.example,Globex LLC,Florida,Tom Becker,Contacted,2023-02-03,
+100536,Omar,Muller,omar.muller536@northwind.example,Northwind LLC,Illinois,Tom Becker,New,2023-12-15,"Asked for a quote, call back Friday"
+100537,Lena,Cohen,lena.cohen537@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Contacted,2023-07-27,
+100538,Diego,Smith,diego.smith538@initech.example,Initech Inc,California,Aisha Rahman,Contacted,2023-02-20,"Wants ""annual plan"" pricing"
+100539,Priya,Silva,priya.silva539@stark.example,Stark Inc,Colorado,Sofia Reyes,Customer,2023-06-27,"Asked for a quote, call back Friday"
+100540,Omar,Khan,omar.khan540@hooli.example,Hooli LLC,New York,Tom Becker,Qualified,2024-05-15,"Asked for a quote, call back Friday"
+100541,Noah,Garcia,noah.garcia541@acme.example,Acme Inc,Texas,Marcus Lee,Unsubscribed,2023-08-04,Met at the spring trade show
+100542,Diego,Khan,diego.khan542@wayne.example,Wayne LLC,Ohio,Marcus Lee,Unsubscribed,2023-10-10,"Wants ""annual plan"" pricing"
+100543,Zoe,Cohen,zoe.cohen543@globex.example,Globex Inc,Florida,Sofia Reyes,Customer,2024-05-28,
+100544,Mia,Muller,mia.muller544@northwind.example,Northwind LLC,Illinois,Dana Whitfield,Qualified,2023-09-18,"Wants ""annual plan"" pricing"
+100545,Noah,Cohen,noah.cohen545@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,Unsubscribed,2023-01-08,
+100546,Liam,Brown,liam.brown546@initech.example,Initech Ltd,California,Sofia Reyes,New,2023-07-02,
+100547,Zoe,Silva,zoe.silva547@stark.example,Stark Ltd,Colorado,Dana Whitfield,Customer,2023-06-23,"Asked for a quote, call back Friday"
+100548,Omar,Khan,omar.khan548@hooli.example,Hooli Ltd,New York,Dana Whitfield,Contacted,2023-05-25,Met at the spring trade show
+100549,Lena,Cohen,lena.cohen549@acme.example,Acme LLC,Texas,Aisha Rahman,Customer,2024-04-28,"Prefers email,
+not phone"
+100550,Ethan,Brown,ethan.brown550@wayne.example,Wayne Inc,Ohio,Marcus Lee,New,2023-05-03,"Wants ""annual plan"" pricing"
+100551,Priya,Garcia,priya.garcia551@globex.example,Globex LLC,Florida,Aisha Rahman,Customer,2024-03-17,"Asked for a quote, call back Friday"
+100552,Mia,Muller,mia.muller552@northwind.example,Northwind Inc,Illinois,Tom Becker,Customer,2023-12-15,
+100553,Lena,Wright,lena.wright553@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Customer,2024-05-10,"Wants ""annual plan"" pricing"
+100554,Liam,Lopez,liam.lopez554@initech.example,Initech Ltd,California,Sofia Reyes,Qualified,2023-05-31,"Asked for a quote, call back Friday"
+100555,Priya,Silva,priya.silva555@stark.example,Stark Ltd,Colorado,Marcus Lee,Customer,2024-04-02,"Asked for a quote, call back Friday"
+100556,Ivan,Lopez,ivan.lopez556@hooli.example,Hooli Ltd,New York,Marcus Lee,New,2023-01-17,"Asked for a quote, call back Friday"
+100557,Noah,Silva,noah.silva557@acme.example,Acme LLC,Texas,Dana Whitfield,Customer,2024-05-30,
+100558,Ethan,Brown,ethan.brown558@wayne.example,Wayne Inc,Ohio,Marcus Lee,Qualified,2023-08-27,
+100559,Ava,Garcia,ava.garcia559@globex.example,Globex Ltd,Florida,Dana Whitfield,Qualified,2023-07-25,"Wants ""annual plan"" pricing"
+100560,Mia,Khan,mia.khan560@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Contacted,2023-08-17,"Wants ""annual plan"" pricing"
+100561,Lena,Nguyen,lena.nguyen561@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Unsubscribed,2024-03-11,"Asked for a quote, call back Friday"
+100562,Liam,Khan,liam.khan562@initech.example,Initech Inc,California,Dana Whitfield,Qualified,2024-02-27,
+100563,Zoe,Garcia,zoe.garcia563@stark.example,Stark LLC,Colorado,Sofia Reyes,Customer,2023-08-02,
+100564,Mia,Muller,mia.muller564@hooli.example,Hooli Ltd,New York,Aisha Rahman,Contacted,2024-01-24,"Asked for a quote, call back Friday"
+100565,Noah,Silva,noah.silva565@acme.example,Acme LLC,Texas,Dana Whitfield,Unsubscribed,2023-04-30,
+100566,Ethan,Muller,ethan.muller566@wayne.example,Wayne Inc,Ohio,Marcus Lee,Unsubscribed,2024-04-23,
+100567,Zoe,Cohen,zoe.cohen567@globex.example,Globex Inc,Florida,Marcus Lee,Contacted,2024-04-02,"Asked for a quote, call back Friday"
+100568,Mia,Khan,mia.khan568@northwind.example,Northwind Inc,Illinois,Dana Whitfield,New,2024-01-16,
+100569,Hana,Nguyen,hana.nguyen569@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Contacted,2024-02-08,"Prefers email,
+not phone"
+100570,Liam,Brown,liam.brown570@initech.example,Initech Ltd,California,Tom Becker,New,2023-07-26,
+100571,Ava,Silva,ava.silva571@stark.example,Stark Ltd,Colorado,Marcus Lee,Qualified,2024-05-12,"Prefers email,
+not phone"
+100572,Mia,Smith,mia.smith572@hooli.example,Hooli Ltd,New York,Aisha Rahman,Customer,2023-05-13,
+100573,Lena,Silva,lena.silva573@acme.example,Acme LLC,Texas,Tom Becker,New,2023-02-25,Met at the spring trade show
+100574,Diego,Khan,diego.khan574@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Qualified,2024-02-23,"Asked for a quote, call back Friday"
+100575,Ava,Silva,ava.silva575@globex.example,Globex Ltd,Florida,Tom Becker,Unsubscribed,2024-01-25,Met at the spring trade show
+100576,Ivan,Lopez,ivan.lopez576@northwind.example,Northwind Inc,Illinois,Marcus Lee,Contacted,2023-12-31,
+100577,Lena,Silva,lena.silva577@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Customer,2023-07-19,
+100578,Ethan,Khan,ethan.khan578@initech.example,Initech LLC,California,Tom Becker,Contacted,2023-06-04,
+100579,Ava,Silva,ava.silva579@stark.example,Stark Inc,Colorado,Marcus Lee,Qualified,2023-06-03,Met at the spring trade show
+100580,Ivan,Lopez,ivan.lopez580@hooli.example,Hooli Ltd,New York,Dana Whitfield,Unsubscribed,2023-09-06,"Asked for a quote, call back Friday"
+100581,Hana,Silva,hana.silva581@acme.example,Acme Ltd,Texas,Sofia Reyes,Qualified,2024-03-23,
+100582,Ethan,Smith,ethan.smith582@wayne.example,Wayne LLC,Ohio,Marcus Lee,Unsubscribed,2023-03-24,
+100583,Priya,Nguyen,priya.nguyen583@globex.example,Globex LLC,Florida,Dana Whitfield,Customer,2023-08-18,Met at the spring trade show
+100584,Omar,Smith,omar.smith584@northwind.example,Northwind Ltd,Illinois,Tom Becker,Qualified,2024-04-29,
+100585,Lena,Cohen,lena.cohen585@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Unsubscribed,2023-01-28,
+100586,Diego,Brown,diego.brown586@initech.example,Initech Inc,California,Tom Becker,Customer,2024-04-07,"Prefers email,
+not phone"
+100587,Priya,Nguyen,priya.nguyen587@stark.example,Stark Inc,Colorado,Marcus Lee,Qualified,2023-04-28,
+100588,Mia,Brown,mia.brown588@hooli.example,Hooli Inc,New York,Aisha Rahman,Contacted,2023-01-17,"Asked for a quote, call back Friday"
+100589,Lena,Cohen,lena.cohen589@acme.example,Acme Ltd,Texas,Marcus Lee,New,2023-04-14,"Wants ""annual plan"" pricing"
+100590,Liam,Lopez,liam.lopez590@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Qualified,2024-03-14,"Wants ""annual plan"" pricing"
+100591,Zoe,Garcia,zoe.garcia591@globex.example,Globex Ltd,Florida,Tom Becker,Unsubscribed,2023-12-20,"Wants ""annual plan"" pricing"
+100592,Omar,Lopez,omar.lopez592@northwind.example,Northwind LLC,Illinois,Tom Becker,Unsubscribed,2024-04-01,"Asked for a quote, call back Friday"
+100593,Lena,Wright,lena.wright593@umbrella.example,Umbrella LLC,Washington,Tom Becker,New,2023-07-23,
+100594,Ethan,Lopez,ethan.lopez594@initech.example,Initech Inc,California,Sofia Reyes,Contacted,2024-01-26,"Asked for a quote, call back Friday"
+100595,Ava,Garcia,ava.garcia595@stark.example,Stark Inc,Colorado,Sofia Reyes,Contacted,2023-09-03,"Wants ""annual plan"" pricing"
+100596,Mia,Smith,mia.smith596@hooli.example,Hooli Ltd,New York,Aisha Rahman,Contacted,2023-04-27,Met at the spring trade show
+100597,Noah,Silva,noah.silva597@acme.example,Acme Inc,Texas,Aisha Rahman,Qualified,2023-08-24,
+100598,Diego,Brown,diego.brown598@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Customer,2024-04-15,
+100599,Zoe,Nguyen,zoe.nguyen599@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2024-03-17,"Prefers email,
+not phone"
+100600,Omar,Khan,omar.khan600@northwind.example,Northwind LLC,Illinois,Dana Whitfield,Contacted,2023-09-26,"Asked for a quote, call back Friday"
+100601,Hana,Cohen,hana.cohen601@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Unsubscribed,2024-01-23,
+100602,Diego,Lopez,diego.lopez602@initech.example,Initech LLC,California,Tom Becker,Unsubscribed,2023-05-03,
+100603,Zoe,Nguyen,zoe.nguyen603@stark.example,Stark LLC,Colorado,Dana Whitfield,New,2024-03-13,
+100604,Ivan,Smith,ivan.smith604@hooli.example,Hooli Inc,New York,Tom Becker,Contacted,2024-04-01,"Asked for a quote, call back Friday"
+100605,Noah,Nguyen,noah.nguyen605@acme.example,Acme Ltd,Texas,Marcus Lee,Unsubscribed,2024-05-30,Met at the spring trade show
+100606,Liam,Smith,liam.smith606@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Qualified,2023-12-29,
+100607,Priya,Silva,priya.silva607@globex.example,Globex Ltd,Florida,Tom Becker,Customer,2023-04-20,
+100608,Mia,Muller,mia.muller608@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Customer,2023-03-10,"Prefers email,
+not phone"
+100609,Hana,Cohen,hana.cohen609@umbrella.example,Umbrella Inc,Washington,Tom Becker,Unsubscribed,2024-02-28,
+100610,Ethan,Brown,ethan.brown610@initech.example,Initech Ltd,California,Dana Whitfield,Contacted,2023-09-24,
+100611,Priya,Garcia,priya.garcia611@stark.example,Stark LLC,Colorado,Sofia Reyes,Unsubscribed,2024-01-13,"Asked for a quote, call back Friday"
+100612,Ivan,Brown,ivan.brown612@hooli.example,Hooli LLC,New York,Marcus Lee,Contacted,2024-05-19,
+100613,Noah,Silva,noah.silva613@acme.example,Acme LLC,Texas,Marcus Lee,New,2023-08-20,Met at the spring trade show
+100614,Liam,Lopez,liam.lopez614@wayne.example,Wayne Ltd,Ohio,Tom Becker,Qualified,2024-04-19,"Asked for a quote, call back Friday"
+100615,Priya,Nguyen,priya.nguyen615@globex.example,Globex LLC,Florida,Sofia Reyes,Unsubscribed,2023-08-06,
+100616,Ivan,Smith,ivan.smith616@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Unsubscribed,2023-01-09,
+100617,Hana,Cohen,hana.cohen617@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Customer,2024-02-12,
+100618,Liam,Khan,liam.khan618@initech.example,Initech LLC,California,Aisha Rahman,Qualified,2023-08-15,"Asked for a quote, call back Friday"
+100619,Zoe,Nguyen,zoe.nguyen619@stark.example,Stark Inc,Colorado,Dana Whitfield,Contacted,2024-04-26,Met at the spring trade show
+100620,Mia,Brown,mia.brown620@hooli.example,Hooli LLC,New York,Tom Becker,Qualified,2023-01-25,"Prefers email,
+not phone"
+100621,Noah,Nguyen,noah.nguyen621@acme.example,Acme LLC,Texas,Sofia Reyes,Customer,2023-12-10,"Asked for a quote, call back Friday"
+100622,Diego,Brown,diego.brown622@wayne.example,Wayne Inc,Ohio,Marcus Lee,Customer,2024-02-27,
+100623,Ava,Silva,ava.silva623@globex.example,Globex LLC,Florida,Marcus Lee,Contacted,2023-08-18,"Wants ""annual plan"" pricing"
+100624,Omar,Khan,omar.khan624@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Contacted,2023-04-15,
+100625,Noah,Wright,noah.wright625@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Customer,2024-05-22,
+100626,Liam,Smith,liam.smith626@initech.example,Initech LLC,California,Aisha Rahman,Qualified,2024-01-18,
+100627,Ava,Nguyen,ava.nguyen627@stark.example,Stark LLC,Colorado,Aisha Rahman,New,2024-04-02,
+100628,Omar,Brown,omar.brown628@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2023-08-21,Met at the spring trade show
+100629,Hana,Wright,hana.wright629@acme.example,Acme Ltd,Texas,Tom Becker,Contacted,2023-08-08,"Asked for a quote, call back Friday"
+100630,Ethan,Smith,ethan.smith630@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Unsubscribed,2024-02-27,"Prefers email,
+not phone"
+100631,Zoe,Silva,zoe.silva631@globex.example,Globex Inc,Florida,Marcus Lee,Contacted,2023-12-24,"Prefers email,
+not phone"
+100632,Omar,Muller,omar.muller632@northwind.example,Northwind LLC,Illinois,Marcus Lee,Unsubscribed,2023-05-25,
+100633,Lena,Wright,lena.wright633@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Unsubscribed,2024-01-19,
+100634,Ethan,Smith,ethan.smith634@initech.example,Initech Inc,California,Marcus Lee,New,2024-03-18,
+100635,Zoe,Cohen,zoe.cohen635@stark.example,Stark Ltd,Colorado,Marcus Lee,Unsubscribed,2023-11-18,"Asked for a quote, call back Friday"
+100636,Omar,Brown,omar.brown636@hooli.example,Hooli Inc,New York,Marcus Lee,Contacted,2023-07-20,"Asked for a quote, call back Friday"
+100637,Lena,Wright,lena.wright637@acme.example,Acme LLC,Texas,Dana Whitfield,Contacted,2023-08-04,"Asked for a quote, call back Friday"
+100638,Diego,Smith,diego.smith638@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Qualified,2023-07-18,"Prefers email,
+not phone"
+100639,Zoe,Cohen,zoe.cohen639@globex.example,Globex Ltd,Florida,Sofia Reyes,New,2023-08-02,"Asked for a quote, call back Friday"
+100640,Omar,Brown,omar.brown640@northwind.example,Northwind LLC,Illinois,Tom Becker,Unsubscribed,2023-08-09,
+100641,Noah,Cohen,noah.cohen641@umbrella.example,Umbrella LLC,Washington,Tom Becker,Qualified,2023-03-21,
+100642,Liam,Khan,liam.khan642@initech.example,Initech Ltd,California,Marcus Lee,New,2024-03-22,
+100643,Priya,Nguyen,priya.nguyen643@stark.example,Stark LLC,Colorado,Aisha Rahman,Qualified,2023-03-31,"Asked for a quote, call back Friday"
+100644,Ivan,Khan,ivan.khan644@hooli.example,Hooli Inc,New York,Sofia Reyes,Qualified,2023-08-17,
+100645,Lena,Nguyen,lena.nguyen645@acme.example,Acme Inc,Texas,Dana Whitfield,Customer,2023-09-01,
+100646,Diego,Muller,diego.muller646@wayne.example,Wayne Ltd,Ohio,Tom Becker,Contacted,2023-03-20,Met at the spring trade show
+100647,Ava,Cohen,ava.cohen647@globex.example,Globex Inc,Florida,Tom Becker,New,2023-06-11,
+100648,Ivan,Lopez,ivan.lopez648@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Customer,2023-08-17,
+100649,Hana,Wright,hana.wright649@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,New,2024-02-28,Met at the spring trade show
+100650,Diego,Smith,diego.smith650@initech.example,Initech Ltd,California,Aisha Rahman,Qualified,2023-11-27,
+100651,Ava,Cohen,ava.cohen651@stark.example,Stark Ltd,Colorado,Tom Becker,New,2023-03-19,
+100652,Ivan,Khan,ivan.khan652@hooli.example,Hooli Inc,New York,Marcus Lee,Contacted,2024-01-24,
+100653,Noah,Silva,noah.silva653@acme.example,Acme LLC,Texas,Marcus Lee,Qualified,2024-04-24,"Asked for a quote, call back Friday"
+100654,Liam,Lopez,liam.lopez654@wayne.example,Wayne Inc,Ohio,Aisha Rahman,Customer,2024-02-27,"Asked for a quote, call back Friday"
+100655,Zoe,Garcia,zoe.garcia655@globex.example,Globex Inc,Florida,Sofia Reyes,Customer,2023-09-15,"Prefers email,
+not phone"
+100656,Ivan,Smith,ivan.smith656@northwind.example,Northwind Ltd,Illinois,Tom Becker,Contacted,2023-08-25,"Prefers email,
+not phone"
+100657,Noah,Garcia,noah.garcia657@umbrella.example,Umbrella LLC,Washington,Aisha Rahman,Contacted,2024-05-18,
+100658,Ethan,Smith,ethan.smith658@initech.example,Initech Ltd,California,Dana Whitfield,Qualified,2024-06-14,
+100659,Ava,Wright,ava.wright659@stark.example,Stark Inc,Colorado,Sofia Reyes,Contacted,2023-09-23,
+100660,Omar,Brown,omar.brown660@hooli.example,Hooli Inc,New York,Sofia Reyes,Unsubscribed,2023-09-06,"Wants ""annual plan"" pricing"
+100661,Lena,Wright,lena.wright661@acme.example,Acme Ltd,Texas,Aisha Rahman,Qualified,2024-03-23,
+100662,Diego,Muller,diego.muller662@wayne.example,Wayne Ltd,Ohio,Tom Becker,Qualified,2024-01-14,
+100663,Priya,Silva,priya.silva663@globex.example,Globex Ltd,Florida,Dana Whitfield,Unsubscribed,2023-04-28,
+100664,Omar,Muller,omar.muller664@northwind.example,Northwind LLC,Illinois,Marcus Lee,Customer,2023-02-02,"Prefers email,
+not phone"
+100665,Hana,Garcia,hana.garcia665@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,New,2023-07-31,"Asked for a quote, call back Friday"
+100666,Ethan,Brown,ethan.brown666@initech.example,Initech LLC,California,Marcus Lee,Unsubscribed,2024-01-06,
+100667,Priya,Wright,priya.wright667@stark.example,Stark Ltd,Colorado,Tom Becker,Contacted,2023-07-21,
+100668,Mia,Muller,mia.muller668@hooli.example,Hooli Inc,New York,Marcus Lee,New,2023-06-30,"Prefers email,
+not phone"
+100669,Hana,Nguyen,hana.nguyen669@acme.example,Acme Inc,Texas,Aisha Rahman,Customer,2023-07-03,
+100670,Liam,Khan,liam.khan670@wayne.example,Wayne Inc,Ohio,Marcus Lee,New,2023-03-16,
+100671,Ava,Silva,ava.silva671@globex.example,Globex LLC,Florida,Aisha Rahman,Qualified,2024-01-25,Met at the spring trade show
+100672,Mia,Brown,mia.brown672@northwind.example,Northwind Inc,Illinois,Marcus Lee,Unsubscribed,2023-11-21,Met at the spring trade show
+100673,Noah,Nguyen,noah.nguyen673@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Qualified,2023-09-01,"Asked for a quote, call back Friday"
+100674,Diego,Brown,diego.brown674@initech.example,Initech LLC,California,Marcus Lee,Customer,2023-07-02,
+100675,Ava,Nguyen,ava.nguyen675@stark.example,Stark Inc,Colorado,Aisha Rahman,Customer,2023-04-24,
+100676,Mia,Khan,mia.khan676@hooli.example,Hooli Inc,New York,Sofia Reyes,Customer,2023-10-16,"Wants ""annual plan"" pricing"
+100677,Lena,Silva,lena.silva677@acme.example,Acme LLC,Texas,Marcus Lee,Contacted,2023-10-19,
+100678,Liam,Lopez,liam.lopez678@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Contacted,2023-05-11,Met at the spring trade show
+100679,Ava,Wright,ava.wright679@globex.example,Globex LLC,Florida,Dana Whitfield,New,2023-07-21,"Prefers email,
+not phone"
+100680,Mia,Khan,mia.khan680@northwind.example,Northwind Inc,Illinois,Tom Becker,Customer,2023-12-11,Met at the spring trade show
+100681,Lena,Wright,lena.wright681@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Qualified,2024-01-19,
+100682,Liam,Lopez,liam.lopez682@initech.example,Initech Ltd,California,Aisha Rahman,New,2023-08-11,
+100683,Ava,Wright,ava.wright683@stark.example,Stark LLC,Colorado,Aisha Rahman,Customer,2023-11-22,"Asked for a quote, call back Friday"
+100684,Ivan,Lopez,ivan.lopez684@hooli.example,Hooli Ltd,New York,Dana Whitfield,Qualified,2024-04-09,"Prefers email,
+not phone"
+100685,Hana,Garcia,hana.garcia685@acme.example,Acme Ltd,Texas,Tom Becker,Unsubscribed,2023-01-04,Met at the spring trade show
+100686,Diego,Muller,diego.muller686@wayne.example,Wayne LLC,Ohio,Marcus Lee,Customer,2023-07-14,"Asked for a quote, call back Friday"
+100687,Zoe,Wright,zoe.wright687@globex.example,Globex LLC,Florida,Marcus Lee,Customer,2023-08-26,"Asked for a quote, call back Friday"
+100688,Omar,Lopez,omar.lopez688@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Customer,2023-04-19,"Prefers email,
+not phone"
+100689,Hana,Garcia,hana.garcia689@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Customer,2023-11-28,"Prefers email,
+not phone"
+100690,Ethan,Brown,ethan.brown690@initech.example,Initech Ltd,California,Dana Whitfield,Contacted,2023-08-11,
+100691,Ava,Wright,ava.wright691@stark.example,Stark Ltd,Colorado,Marcus Lee,New,2023-05-06,"Asked for a quote, call back Friday"
+100692,Ivan,Brown,ivan.brown692@hooli.example,Hooli Inc,New York,Tom Becker,Qualified,2024-06-20,
+100693,Hana,Garcia,hana.garcia693@acme.example,Acme Ltd,Texas,Aisha Rahman,Unsubscribed,2024-04-12,"Prefers email,
+not phone"
+100694,Liam,Muller,liam.muller694@wayne.example,Wayne Ltd,Ohio,Marcus Lee,New,2024-06-10,"Prefers email,
+not phone"
+100695,Zoe,Cohen,zoe.cohen695@globex.example,Globex LLC,Florida,Aisha Rahman,New,2023-06-19,
+100696,Mia,Smith,mia.smith696@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Contacted,2023-03-18,"Prefers email,
+not phone"
+100697,Lena,Wright,lena.wright697@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,New,2023-10-11,
+100698,Ethan,Brown,ethan.brown698@initech.example,Initech Ltd,California,Sofia Reyes,Unsubscribed,2024-03-22,
+100699,Zoe,Garcia,zoe.garcia699@stark.example,Stark Inc,Colorado,Tom Becker,Customer,2024-02-02,
+100700,Mia,Brown,mia.brown700@hooli.example,Hooli LLC,New York,Tom Becker,Qualified,2024-01-08,"Wants ""annual plan"" pricing"
+100701,Hana,Cohen,hana.cohen701@acme.example,Acme Inc,Texas,Tom Becker,Qualified,2023-08-16,"Prefers email,
+not phone"
+100702,Liam,Muller,liam.muller702@wayne.example,Wayne Inc,Ohio,Marcus Lee,Qualified,2024-05-29,Met at the spring trade show
+100703,Priya,Cohen,priya.cohen703@globex.example,Globex Inc,Florida,Dana Whitfield,New,2024-04-22,"Wants ""annual plan"" pricing"
+100704,Mia,Muller,mia.muller704@northwind.example,Northwind Inc,Illinois,Aisha Rahman,New,2023-03-26,
+100705,Noah,Nguyen,noah.nguyen705@umbrella.example,Umbrella Inc,Washington,Tom Becker,New,2023-02-09,
+100706,Diego,Lopez,diego.lopez706@initech.example,Initech Inc,California,Aisha Rahman,New,2023-08-15,"Wants ""annual plan"" pricing"
+100707,Priya,Cohen,priya.cohen707@stark.example,Stark Inc,Colorado,Aisha Rahman,Unsubscribed,2024-04-02,
+100708,Mia,Lopez,mia.lopez708@hooli.example,Hooli Inc,New York,Dana Whitfield,Unsubscribed,2023-04-03,
+100709,Noah,Cohen,noah.cohen709@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2023-12-18,
+100710,Diego,Lopez,diego.lopez710@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Contacted,2023-03-20,"Prefers email,
+not phone"
+100711,Zoe,Wright,zoe.wright711@globex.example,Globex Ltd,Florida,Marcus Lee,New,2023-09-03,
+100712,Omar,Khan,omar.khan712@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Qualified,2023-08-05,
+100713,Lena,Nguyen,lena.nguyen713@umbrella.example,Umbrella Inc,Washington,Tom Becker,New,2024-02-24,
+100714,Liam,Brown,liam.brown714@initech.example,Initech Inc,California,Dana Whitfield,New,2023-03-12,Met at the spring trade show
+100715,Ava,Wright,ava.wright715@stark.example,Stark Inc,Colorado,Marcus Lee,Unsubscribed,2023-08-02,"Prefers email,
+not phone"
+100716,Omar,Brown,omar.brown716@hooli.example,Hooli Ltd,New York,Aisha Rahman,Contacted,2024-04-09,
+100717,Hana,Silva,hana.silva717@acme.example,Acme Ltd,Texas,Marcus Lee,Contacted,2023-02-17,"Prefers email,
+not phone"
+100718,Liam,Lopez,liam.lopez718@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Qualified,2023-09-16,"Prefers email,
+not phone"
+100719,Zoe,Wright,zoe.wright719@globex.example,Globex Inc,Florida,Marcus Lee,New,2024-03-09,"Asked for a quote, call back Friday"
+100720,Omar,Lopez,omar.lopez720@northwind.example,Northwind LLC,Illinois,Aisha Rahman,New,2023-06-30,"Asked for a quote, call back Friday"
+100721,Hana,Nguyen,hana.nguyen721@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Customer,2023-12-06,
+100722,Diego,Brown,diego.brown722@initech.example,Initech LLC,California,Dana Whitfield,Qualified,2023-01-27,
+100723,Zoe,Wright,zoe.wright723@stark.example,Stark Inc,Colorado,Sofia Reyes,Qualified,2023-03-07,
+100724,Omar,Smith,omar.smith724@hooli.example,Hooli Inc,New York,Marcus Lee,Qualified,2023-08-25,Met at the spring trade show
+100725,Noah,Garcia,noah.garcia725@acme.example,Acme LLC,Texas,Marcus Lee,New,2023-03-13,"Wants ""annual plan"" pricing"
+100726,Liam,Smith,liam.smith726@wayne.example,Wayne Inc,Ohio,Tom Becker,Contacted,2023-02-12,"Asked for a quote, call back Friday"
+100727,Ava,Cohen,ava.cohen727@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2024-02-22,"Prefers email,
+not phone"
+100728,Omar,Brown,omar.brown728@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,New,2023-03-26,
+100729,Hana,Silva,hana.silva729@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Unsubscribed,2023-10-23,
+100730,Liam,Brown,liam.brown730@initech.example,Initech Ltd,California,Aisha Rahman,Unsubscribed,2023-03-24,
+100731,Priya,Silva,priya.silva731@stark.example,Stark Ltd,Colorado,Dana Whitfield,New,2023-01-30,"Prefers email,
+not phone"
+100732,Mia,Brown,mia.brown732@hooli.example,Hooli LLC,New York,Sofia Reyes,Unsubscribed,2023-03-06,"Prefers email,
+not phone"
+100733,Lena,Cohen,lena.cohen733@acme.example,Acme LLC,Texas,Dana Whitfield,Unsubscribed,2023-04-10,"Prefers email,
+not phone"
+100734,Ethan,Smith,ethan.smith734@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Qualified,2024-05-01,"Asked for a quote, call back Friday"
+100735,Priya,Wright,priya.wright735@globex.example,Globex LLC,Florida,Tom Becker,Customer,2023-06-07,"Asked for a quote, call back Friday"
+100736,Omar,Muller,omar.muller736@northwind.example,Northwind LLC,Illinois,Marcus Lee,Unsubscribed,2024-04-29,
+100737,Hana,Silva,hana.silva737@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Qualified,2023-04-26,"Prefers email,
+not phone"
+100738,Ethan,Muller,ethan.muller738@initech.example,Initech Ltd,California,Tom Becker,Customer,2023-10-02,"Wants ""annual plan"" pricing"
+100739,Zoe,Wright,zoe.wright739@stark.example,Stark Ltd,Colorado,Marcus Lee,Contacted,2023-11-18,Met at the spring trade show
+100740,Mia,Lopez,mia.lopez740@hooli.example,Hooli Ltd,New York,Sofia Reyes,Unsubscribed,2023-05-17,"Wants ""annual plan"" pricing"
+100741,Noah,Cohen,noah.cohen741@acme.example,Acme Inc,Texas,Tom Becker,Unsubscribed,2023-02-05,
+100742,Liam,Muller,liam.muller742@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Customer,2024-06-02,"Prefers email,
+not phone"
+100743,Priya,Silva,priya.silva743@globex.example,Globex LLC,Florida,Sofia Reyes,Contacted,2023-10-01,
+100744,Ivan,Smith,ivan.smith744@northwind.example,Northwind Inc,Illinois,Tom Becker,Contacted,2023-05-17,
+100745,Noah,Silva,noah.silva745@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Qualified,2024-05-02,"Prefers email,
+not phone"
+100746,Ethan,Khan,ethan.khan746@initech.example,Initech LLC,California,Marcus Lee,Customer,2023-03-12,"Wants ""annual plan"" pricing"
+100747,Priya,Wright,priya.wright747@stark.example,Stark Ltd,Colorado,Marcus Lee,Contacted,2023-03-19,Met at the spring trade show
+100748,Ivan,Smith,ivan.smith748@hooli.example,Hooli Ltd,New York,Tom Becker,Contacted,2023-03-06,"Prefers email,
+not phone"
+100749,Hana,Cohen,hana.cohen749@acme.example,Acme LLC,Texas,Marcus Lee,Qualified,2024-06-07,
+100750,Ethan,Brown,ethan.brown750@wayne.example,Wayne Inc,Ohio,Aisha Rahman,New,2024-02-27,"Wants ""annual plan"" pricing"
+100751,Zoe,Nguyen,zoe.nguyen751@globex.example,Globex Ltd,Florida,Marcus Lee,Unsubscribed,2023-09-15,"Asked for a quote, call back Friday"
+100752,Ivan,Lopez,ivan.lopez752@northwind.example,Northwind LLC,Illinois,Marcus Lee,New,2024-05-11,"Prefers email,
+not phone"
+100753,Lena,Nguyen,lena.nguyen753@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Unsubscribed,2023-11-12,"Wants ""annual plan"" pricing"
+100754,Liam,Smith,liam.smith754@initech.example,Initech Ltd,California,Aisha Rahman,Qualified,2023-01-03,
+100755,Priya,Garcia,priya.garcia755@stark.example,Stark LLC,Colorado,Sofia Reyes,Contacted,2023-05-30,
+100756,Mia,Lopez,mia.lopez756@hooli.example,Hooli Ltd,New York,Marcus Lee,Contacted,2024-05-19,
+100757,Hana,Wright,hana.wright757@acme.example,Acme Inc,Texas,Dana Whitfield,Contacted,2024-04-04,Met at the spring trade show
+100758,Liam,Brown,liam.brown758@wayne.example,Wayne LLC,Ohio,Sofia Reyes,Unsubscribed,2023-09-04,"Asked for a quote, call back Friday"
+100759,Ava,Cohen,ava.cohen759@globex.example,Globex Ltd,Florida,Marcus Lee,Unsubscribed,2024-06-17,"Wants ""annual plan"" pricing"
+100760,Omar,Khan,omar.khan760@northwind.example,Northwind LLC,Illinois,Tom Becker,Contacted,2024-03-24,Met at the spring trade show
+100761,Noah,Garcia,noah.garcia761@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Customer,2023-03-21,"Wants ""annual plan"" pricing"
+100762,Diego,Khan,diego.khan762@initech.example,Initech Ltd,California,Dana Whitfield,Contacted,2023-04-13,
+100763,Priya,Nguyen,priya.nguyen763@stark.example,Stark Inc,Colorado,Aisha Rahman,Customer,2023-01-30,Met at the spring trade show
+100764,Omar,Lopez,omar.lopez764@hooli.example,Hooli LLC,New York,Marcus Lee,New,2023-11-25,"Wants ""annual plan"" pricing"
+100765,Hana,Garcia,hana.garcia765@acme.example,Acme LLC,Texas,Marcus Lee,New,2024-05-06,Met at the spring trade show
+100766,Liam,Khan,liam.khan766@wayne.example,Wayne Inc,Ohio,Tom Becker,Customer,2023-04-13,
+100767,Ava,Wright,ava.wright767@globex.example,Globex Ltd,Florida,Tom Becker,Customer,2024-05-16,"Asked for a quote, call back Friday"
+100768,Ivan,Lopez,ivan.lopez768@northwind.example,Northwind Inc,Illinois,Dana Whitfield,Customer,2024-04-17,Met at the spring trade show
+100769,Noah,Cohen,noah.cohen769@umbrella.example,Umbrella Inc,Washington,Tom Becker,Customer,2024-02-04,"Prefers email,
+not phone"
+100770,Liam,Khan,liam.khan770@initech.example,Initech LLC,California,Aisha Rahman,Customer,2023-12-25,"Asked for a quote, call back Friday"
+100771,Ava,Cohen,ava.cohen771@stark.example,Stark Ltd,Colorado,Dana Whitfield,New,2023-06-23,"Prefers email,
+not phone"
+100772,Mia,Lopez,mia.lopez772@hooli.example,Hooli LLC,New York,Sofia Reyes,Contacted,2024-01-20,"Asked for a quote, call back Friday"
+100773,Noah,Cohen,noah.cohen773@acme.example,Acme Inc,Texas,Marcus Lee,Unsubscribed,2023-12-22,
+100774,Ethan,Smith,ethan.smith774@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Contacted,2023-09-16,
+100775,Ava,Wright,ava.wright775@globex.example,Globex LLC,Florida,Dana Whitfield,Contacted,2023-02-03,"Asked for a quote, call back Friday"
+100776,Ivan,Khan,ivan.khan776@northwind.example,Northwind LLC,Illinois,Marcus Lee,New,2024-03-16,"Asked for a quote, call back Friday"
+100777,Lena,Silva,lena.silva777@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,New,2024-01-03,
+100778,Liam,Brown,liam.brown778@initech.example,Initech LLC,California,Tom Becker,New,2023-02-28,
+100779,Ava,Wright,ava.wright779@stark.example,Stark Ltd,Colorado,Tom Becker,Qualified,2023-02-27,Met at the spring trade show
+100780,Omar,Khan,omar.khan780@hooli.example,Hooli Inc,New York,Marcus Lee,Qualified,2023-02-02,Met at the spring trade show
+100781,Hana,Nguyen,hana.nguyen781@acme.example,Acme Ltd,Texas,Dana Whitfield,Customer,2024-05-26,"Asked for a quote, call back Friday"
+100782,Ethan,Khan,ethan.khan782@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Customer,2023-11-27,
+100783,Ava,Nguyen,ava.nguyen783@globex.example,Globex Inc,Florida,Marcus Lee,New,2024-05-20,"Wants ""annual plan"" pricing"
+100784,Omar,Khan,omar.khan784@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,New,2024-01-08,"Wants ""annual plan"" pricing"
+100785,Lena,Garcia,lena.garcia785@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Contacted,2023-09-13,"Wants ""annual plan"" pricing"
+100786,Diego,Muller,diego.muller786@initech.example,Initech LLC,California,Tom Becker,New,2023-08-23,"Prefers email,
+not phone"
+100787,Ava,Wright,ava.wright787@stark.example,Stark Ltd,Colorado,Marcus Lee,Customer,2024-02-06,
+100788,Mia,Lopez,mia.lopez788@hooli.example,Hooli LLC,New York,Tom Becker,Qualified,2023-12-11,
+100789,Noah,Silva,noah.silva789@acme.example,Acme LLC,Texas,Dana Whitfield,Customer,2023-08-12,"Prefers email,
+not phone"
+100790,Diego,Muller,diego.muller790@wayne.example,Wayne LLC,Ohio,Marcus Lee,New,2024-06-02,
+100791,Zoe,Nguyen,zoe.nguyen791@globex.example,Globex Ltd,Florida,Dana Whitfield,New,2023-04-20,"Wants ""annual plan"" pricing"
+100792,Mia,Khan,mia.khan792@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Contacted,2024-06-08,Met at the spring trade show
+100793,Hana,Silva,hana.silva793@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Unsubscribed,2023-05-16,
+100794,Diego,Khan,diego.khan794@initech.example,Initech LLC,California,Marcus Lee,Contacted,2023-07-22,
+100795,Priya,Silva,priya.silva795@stark.example,Stark Ltd,Colorado,Aisha Rahman,Customer,2024-03-17,
+100796,Ivan,Muller,ivan.muller796@hooli.example,Hooli LLC,New York,Sofia Reyes,Qualified,2023-01-05,"Wants ""annual plan"" pricing"
+100797,Noah,Nguyen,noah.nguyen797@acme.example,Acme Inc,Texas,Sofia Reyes,Customer,2023-07-03,
+100798,Liam,Smith,liam.smith798@wayne.example,Wayne LLC,Ohio,Marcus Lee,Qualified,2024-01-26,"Asked for a quote, call back Friday"
+100799,Priya,Cohen,priya.cohen799@globex.example,Globex LLC,Florida,Sofia Reyes,New,2023-12-04,"Asked for a quote, call back Friday"
+100800,Mia,Lopez,mia.lopez800@northwind.example,Northwind Inc,Illinois,Tom Becker,Unsubscribed,2023-12-19,"Asked for a quote, call back Friday"
+100801,Lena,Wright,lena.wright801@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Contacted,2023-02-01,"Wants ""annual plan"" pricing"
+100802,Diego,Khan,diego.khan802@initech.example,Initech LLC,California,Sofia Reyes,Qualified,2023-11-03,
+100803,Ava,Nguyen,ava.nguyen803@stark.example,Stark Ltd,Colorado,Tom Becker,Qualified,2024-06-01,Met at the spring trade show
+100804,Omar,Lopez,omar.lopez804@hooli.example,Hooli LLC,New York,Marcus Lee,Qualified,2024-02-25,Met at the spring trade show
+100805,Lena,Nguyen,lena.nguyen805@acme.example,Acme Ltd,Texas,Aisha Rahman,Qualified,2023-09-21,
+100806,Ethan,Muller,ethan.muller806@wayne.example,Wayne LLC,Ohio,Marcus Lee,Customer,2023-01-23,
+100807,Ava,Wright,ava.wright807@globex.example,Globex Inc,Florida,Tom Becker,Qualified,2023-12-16,"Asked for a quote, call back Friday"
+100808,Mia,Lopez,mia.lopez808@northwind.example,Northwind Inc,Illinois,Tom Becker,Qualified,2023-02-18,
+100809,Lena,Nguyen,lena.nguyen809@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,New,2023-05-08,"Wants ""annual plan"" pricing"
+100810,Ethan,Muller,ethan.muller810@initech.example,Initech Inc,California,Tom Becker,Unsubscribed,2024-05-29,"Prefers email,
+not phone"
+100811,Priya,Silva,priya.silva811@stark.example,Stark Inc,Colorado,Dana Whitfield,New,2023-06-23,Met at the spring trade show
+100812,Mia,Smith,mia.smith812@hooli.example,Hooli LLC,New York,Dana Whitfield,Customer,2023-08-01,"Prefers email,
+not phone"
+100813,Noah,Silva,noah.silva813@acme.example,Acme Inc,Texas,Aisha Rahman,Qualified,2023-09-25,
+100814,Diego,Khan,diego.khan814@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2023-01-03,Met at the spring trade show
+100815,Ava,Garcia,ava.garcia815@globex.example,Globex Ltd,Florida,Dana Whitfield,Unsubscribed,2023-12-20,"Prefers email,
+not phone"
+100816,Omar,Khan,omar.khan816@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Customer,2023-09-10,Met at the spring trade show
+100817,Hana,Silva,hana.silva817@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Unsubscribed,2023-10-15,"Asked for a quote, call back Friday"
+100818,Liam,Muller,liam.muller818@initech.example,Initech LLC,California,Tom Becker,Unsubscribed,2023-10-18,Met at the spring trade show
+100819,Ava,Silva,ava.silva819@stark.example,Stark Ltd,Colorado,Tom Becker,Contacted,2023-12-08,"Asked for a quote, call back Friday"
+100820,Omar,Muller,omar.muller820@hooli.example,Hooli Inc,New York,Marcus Lee,Customer,2023-08-17,"Prefers email,
+not phone"
+100821,Lena,Garcia,lena.garcia821@acme.example,Acme Ltd,Texas,Marcus Lee,Qualified,2024-01-03,"Wants ""annual plan"" pricing"
+100822,Ethan,Brown,ethan.brown822@wayne.example,Wayne Inc,Ohio,Marcus Lee,Contacted,2024-01-18,"Wants ""annual plan"" pricing"
+100823,Priya,Garcia,priya.garcia823@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2023-12-20,Met at the spring trade show
+100824,Omar,Lopez,omar.lopez824@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Contacted,2024-05-03,
+100825,Lena,Nguyen,lena.nguyen825@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Customer,2024-04-28,"Asked for a quote, call back Friday"
+100826,Ethan,Muller,ethan.muller826@initech.example,Initech Ltd,California,Marcus Lee,Qualified,2023-09-16,"Prefers email,
+not phone"
+100827,Zoe,Silva,zoe.silva827@stark.example,Stark Ltd,Colorado,Dana Whitfield,Unsubscribed,2023-07-05,
+100828,Omar,Brown,omar.brown828@hooli.example,Hooli LLC,New York,Sofia Reyes,Unsubscribed,2024-04-29,"Prefers email,
+not phone"
+100829,Hana,Nguyen,hana.nguyen829@acme.example,Acme LLC,Texas,Dana Whitfield,Customer,2023-07-31,
+100830,Ethan,Khan,ethan.khan830@wayne.example,Wayne LLC,Ohio,Dana Whitfield,Customer,2023-12-25,
+100831,Ava,Wright,ava.wright831@globex.example,Globex Inc,Florida,Aisha Rahman,New,2023-07-09,"Wants ""annual plan"" pricing"
+100832,Omar,Lopez,omar.lopez832@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,New,2023-01-13,
+100833,Noah,Wright,noah.wright833@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Contacted,2023-07-27,"Wants ""annual plan"" pricing"
+100834,Liam,Smith,liam.smith834@initech.example,Initech Ltd,California,Dana Whitfield,Customer,2024-05-25,
+100835,Ava,Wright,ava.wright835@stark.example,Stark LLC,Colorado,Dana Whitfield,New,2023-07-17,"Prefers email,
+not phone"
+100836,Ivan,Muller,ivan.muller836@hooli.example,Hooli LLC,New York,Marcus Lee,New,2024-01-12,
+100837,Noah,Silva,noah.silva837@acme.example,Acme LLC,Texas,Dana Whitfield,Unsubscribed,2023-04-22,"Asked for a quote, call back Friday"
+100838,Ethan,Khan,ethan.khan838@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Contacted,2023-05-19,
+100839,Ava,Cohen,ava.cohen839@globex.example,Globex Ltd,Florida,Marcus Lee,Unsubscribed,2023-09-27,Met at the spring trade show
+100840,Omar,Lopez,omar.lopez840@northwind.example,Northwind LLC,Illinois,Tom Becker,Customer,2023-08-25,Met at the spring trade show
+100841,Lena,Silva,lena.silva841@umbrella.example,Umbrella LLC,Washington,Tom Becker,Contacted,2023-10-03,
+100842,Diego,Brown,diego.brown842@initech.example,Initech Inc,California,Sofia Reyes,Qualified,2024-02-07,"Prefers email,
+not phone"
+100843,Ava,Cohen,ava.cohen843@stark.example,Stark LLC,Colorado,Aisha Rahman,Qualified,2024-04-30,
+100844,Mia,Khan,mia.khan844@hooli.example,Hooli Ltd,New York,Aisha Rahman,Unsubscribed,2024-04-05,Met at the spring trade show
+100845,Hana,Wright,hana.wright845@acme.example,Acme LLC,Texas,Dana Whitfield,Customer,2024-01-07,
+100846,Ethan,Khan,ethan.khan846@wayne.example,Wayne Inc,Ohio,Marcus Lee,New,2023-08-03,
+100847,Priya,Garcia,priya.garcia847@globex.example,Globex Inc,Florida,Marcus Lee,Customer,2023-05-14,
+100848,Omar,Brown,omar.brown848@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,Unsubscribed,2023-08-29,
+100849,Hana,Silva,hana.silva849@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Unsubscribed,2024-01-03,
+100850,Ethan,Muller,ethan.muller850@initech.example,Initech Ltd,California,Dana Whitfield,Customer,2024-01-22,
+100851,Ava,Nguyen,ava.nguyen851@stark.example,Stark Ltd,Colorado,Marcus Lee,Unsubscribed,2023-05-22,
+100852,Ivan,Smith,ivan.smith852@hooli.example,Hooli Ltd,New York,Marcus Lee,Contacted,2023-09-14,"Asked for a quote, call back Friday"
+100853,Hana,Garcia,hana.garcia853@acme.example,Acme LLC,Texas,Marcus Lee,Contacted,2024-06-03,"Prefers email,
+not phone"
+100854,Liam,Brown,liam.brown854@wayne.example,Wayne Inc,Ohio,Tom Becker,Contacted,2023-10-02,
+100855,Priya,Nguyen,priya.nguyen855@globex.example,Globex Inc,Florida,Marcus Lee,Customer,2023-01-06,"Asked for a quote, call back Friday"
+100856,Ivan,Muller,ivan.muller856@northwind.example,Northwind Ltd,Illinois,Tom Becker,Contacted,2024-02-13,"Wants ""annual plan"" pricing"
+100857,Hana,Nguyen,hana.nguyen857@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Contacted,2023-04-26,"Prefers email,
+not phone"
+100858,Diego,Brown,diego.brown858@initech.example,Initech Ltd,California,Dana Whitfield,New,2023-09-08,"Asked for a quote, call back Friday"
+100859,Zoe,Cohen,zoe.cohen859@stark.example,Stark Ltd,Colorado,Aisha Rahman,Contacted,2024-06-17,
+100860,Mia,Brown,mia.brown860@hooli.example,Hooli Inc,New York,Aisha Rahman,Unsubscribed,2023-03-26,"Wants ""annual plan"" pricing"
+100861,Lena,Garcia,lena.garcia861@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2024-01-27,Met at the spring trade show
+100862,Ethan,Khan,ethan.khan862@wayne.example,Wayne LLC,Ohio,Sofia Reyes,New,2023-01-07,
+100863,Zoe,Wright,zoe.wright863@globex.example,Globex Inc,Florida,Sofia Reyes,Unsubscribed,2023-04-28,
+100864,Ivan,Muller,ivan.muller864@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Unsubscribed,2023-03-22,
+100865,Lena,Cohen,lena.cohen865@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Contacted,2023-11-28,"Prefers email,
+not phone"
+100866,Diego,Khan,diego.khan866@initech.example,Initech LLC,California,Marcus Lee,Unsubscribed,2024-04-11,"Prefers email,
+not phone"
+100867,Priya,Wright,priya.wright867@stark.example,Stark Ltd,Colorado,Marcus Lee,Contacted,2023-09-11,"Wants ""annual plan"" pricing"
+100868,Ivan,Khan,ivan.khan868@hooli.example,Hooli Inc,New York,Aisha Rahman,Qualified,2024-04-13,
+100869,Lena,Cohen,lena.cohen869@acme.example,Acme Ltd,Texas,Tom Becker,New,2024-05-18,"Asked for a quote, call back Friday"
+100870,Ethan,Smith,ethan.smith870@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Contacted,2023-05-31,"Asked for a quote, call back Friday"
+100871,Zoe,Cohen,zoe.cohen871@globex.example,Globex LLC,Florida,Sofia Reyes,Qualified,2023-08-18,"Wants ""annual plan"" pricing"
+100872,Mia,Brown,mia.brown872@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Qualified,2023-11-21,"Prefers email,
+not phone"
+100873,Noah,Cohen,noah.cohen873@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,New,2023-03-05,
+100874,Diego,Brown,diego.brown874@initech.example,Initech Ltd,California,Dana Whitfield,Customer,2023-01-23,"Wants ""annual plan"" pricing"
+100875,Ava,Silva,ava.silva875@stark.example,Stark Ltd,Colorado,Marcus Lee,New,2024-04-14,"Wants ""annual plan"" pricing"
+100876,Ivan,Khan,ivan.khan876@hooli.example,Hooli Ltd,New York,Sofia Reyes,Qualified,2023-01-21,"Prefers email,
+not phone"
+100877,Lena,Silva,lena.silva877@acme.example,Acme Ltd,Texas,Dana Whitfield,New,2024-05-10,
+100878,Liam,Brown,liam.brown878@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Customer,2023-04-21,"Prefers email,
+not phone"
+100879,Ava,Silva,ava.silva879@globex.example,Globex Ltd,Florida,Dana Whitfield,Unsubscribed,2023-04-04,
+100880,Ivan,Khan,ivan.khan880@northwind.example,Northwind Inc,Illinois,Marcus Lee,Unsubscribed,2023-09-10,
+100881,Lena,Nguyen,lena.nguyen881@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Contacted,2023-12-14,
+100882,Ethan,Brown,ethan.brown882@initech.example,Initech Ltd,California,Aisha Rahman,Qualified,2023-08-11,
+100883,Priya,Silva,priya.silva883@stark.example,Stark Inc,Colorado,Sofia Reyes,New,2023-11-18,Met at the spring trade show
+100884,Omar,Lopez,omar.lopez884@hooli.example,Hooli Inc,New York,Tom Becker,Unsubscribed,2023-10-28,"Asked for a quote, call back Friday"
+100885,Lena,Garcia,lena.garcia885@acme.example,Acme Ltd,Texas,Marcus Lee,Customer,2023-04-06,"Wants ""annual plan"" pricing"
+100886,Ethan,Muller,ethan.muller886@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Contacted,2023-08-23,"Prefers email,
+not phone"
+100887,Zoe,Garcia,zoe.garcia887@globex.example,Globex LLC,Florida,Dana Whitfield,New,2024-05-16,"Prefers email,
+not phone"
+100888,Ivan,Muller,ivan.muller888@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Contacted,2023-01-09,Met at the spring trade show
+100889,Noah,Silva,noah.silva889@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Customer,2023-01-08,"Asked for a quote, call back Friday"
+100890,Ethan,Brown,ethan.brown890@initech.example,Initech Ltd,California,Aisha Rahman,Contacted,2023-12-05,
+100891,Priya,Nguyen,priya.nguyen891@stark.example,Stark LLC,Colorado,Marcus Lee,Qualified,2023-11-22,"Asked for a quote, call back Friday"
+100892,Ivan,Muller,ivan.muller892@hooli.example,Hooli Ltd,New York,Tom Becker,Customer,2023-08-01,
+100893,Lena,Nguyen,lena.nguyen893@acme.example,Acme Inc,Texas,Tom Becker,Unsubscribed,2023-04-06,"Asked for a quote, call back Friday"
+100894,Ethan,Smith,ethan.smith894@wayne.example,Wayne LLC,Ohio,Aisha Rahman,New,2024-02-07,"Asked for a quote, call back Friday"
+100895,Priya,Wright,priya.wright895@globex.example,Globex LLC,Florida,Marcus Lee,Unsubscribed,2023-01-22,
+100896,Mia,Khan,mia.khan896@northwind.example,Northwind LLC,Illinois,Tom Becker,New,2024-01-16,"Wants ""annual plan"" pricing"
+100897,Noah,Silva,noah.silva897@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Qualified,2023-01-16,Met at the spring trade show
+100898,Liam,Muller,liam.muller898@initech.example,Initech Inc,California,Tom Becker,Unsubscribed,2023-08-23,
+100899,Priya,Nguyen,priya.nguyen899@stark.example,Stark Ltd,Colorado,Sofia Reyes,Unsubscribed,2023-08-06,"Wants ""annual plan"" pricing"
+100900,Omar,Brown,omar.brown900@hooli.example,Hooli LLC,New York,Marcus Lee,Contacted,2024-01-16,
+100901,Lena,Nguyen,lena.nguyen901@acme.example,Acme Ltd,Texas,Dana Whitfield,Customer,2024-05-30,"Wants ""annual plan"" pricing"
+100902,Diego,Lopez,diego.lopez902@wayne.example,Wayne Ltd,Ohio,Tom Becker,New,2023-02-20,"Asked for a quote, call back Friday"
+100903,Priya,Nguyen,priya.nguyen903@globex.example,Globex Inc,Florida,Dana Whitfield,Qualified,2023-07-17,"Asked for a quote, call back Friday"
+100904,Omar,Khan,omar.khan904@northwind.example,Northwind Ltd,Illinois,Tom Becker,New,2024-01-04,
+100905,Noah,Nguyen,noah.nguyen905@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,New,2023-04-22,
+100906,Liam,Muller,liam.muller906@initech.example,Initech Ltd,California,Dana Whitfield,Customer,2023-06-16,"Prefers email,
+not phone"
+100907,Zoe,Garcia,zoe.garcia907@stark.example,Stark Inc,Colorado,Dana Whitfield,New,2024-02-14,Met at the spring trade show
+100908,Ivan,Smith,ivan.smith908@hooli.example,Hooli Ltd,New York,Dana Whitfield,Qualified,2023-05-29,Met at the spring trade show
+100909,Noah,Garcia,noah.garcia909@acme.example,Acme Ltd,Texas,Tom Becker,New,2023-06-21,"Asked for a quote, call back Friday"
+100910,Ethan,Smith,ethan.smith910@wayne.example,Wayne Inc,Ohio,Tom Becker,New,2023-08-03,"Prefers email,
+not phone"
+100911,Zoe,Garcia,zoe.garcia911@globex.example,Globex LLC,Florida,Marcus Lee,Customer,2024-02-10,"Prefers email,
+not phone"
+100912,Ivan,Muller,ivan.muller912@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Customer,2023-09-10,
+100913,Hana,Nguyen,hana.nguyen913@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Qualified,2024-06-07,
+100914,Ethan,Smith,ethan.smith914@initech.example,Initech Ltd,California,Tom Becker,Qualified,2024-03-26,"Asked for a quote, call back Friday"
+100915,Priya,Nguyen,priya.nguyen915@stark.example,Stark LLC,Colorado,Sofia Reyes,Qualified,2023-02-15,
+100916,Ivan,Lopez,ivan.lopez916@hooli.example,Hooli Ltd,New York,Aisha Rahman,Unsubscribed,2023-11-13,
+100917,Noah,Cohen,noah.cohen917@acme.example,Acme Ltd,Texas,Tom Becker,New,2023-03-13,"Prefers email,
+not phone"
+100918,Ethan,Khan,ethan.khan918@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Unsubscribed,2023-05-15,"Prefers email,
+not phone"
+100919,Ava,Garcia,ava.garcia919@globex.example,Globex Ltd,Florida,Sofia Reyes,Qualified,2024-05-12,"Prefers email,
+not phone"
+100920,Ivan,Lopez,ivan.lopez920@northwind.example,Northwind LLC,Illinois,Dana Whitfield,Unsubscribed,2023-10-24,"Asked for a quote, call back Friday"
+100921,Hana,Silva,hana.silva921@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Customer,2023-07-11,Met at the spring trade show
+100922,Ethan,Brown,ethan.brown922@initech.example,Initech Ltd,California,Tom Becker,Contacted,2023-11-19,
+100923,Ava,Wright,ava.wright923@stark.example,Stark LLC,Colorado,Dana Whitfield,Customer,2024-01-01,"Wants ""annual plan"" pricing"
+100924,Ivan,Khan,ivan.khan924@hooli.example,Hooli Ltd,New York,Dana Whitfield,New,2023-02-14,"Wants ""annual plan"" pricing"
+100925,Hana,Cohen,hana.cohen925@acme.example,Acme Ltd,Texas,Dana Whitfield,Qualified,2023-01-24,
+100926,Diego,Brown,diego.brown926@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Qualified,2024-03-18,
+100927,Ava,Nguyen,ava.nguyen927@globex.example,Globex Ltd,Florida,Sofia Reyes,Customer,2023-07-09,
+100928,Ivan,Khan,ivan.khan928@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Qualified,2023-11-17,"Asked for a quote, call back Friday"
+100929,Noah,Cohen,noah.cohen929@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Qualified,2023-03-25,"Prefers email,
+not phone"
+100930,Ethan,Lopez,ethan.lopez930@initech.example,Initech LLC,California,Sofia Reyes,Customer,2023-07-30,
+100931,Ava,Wright,ava.wright931@stark.example,Stark LLC,Colorado,Sofia Reyes,Contacted,2024-05-24,
+100932,Mia,Lopez,mia.lopez932@hooli.example,Hooli Ltd,New York,Sofia Reyes,New,2024-05-11,
+100933,Noah,Silva,noah.silva933@acme.example,Acme LLC,Texas,Tom Becker,Contacted,2023-06-17,"Asked for a quote, call back Friday"
+100934,Diego,Brown,diego.brown934@wayne.example,Wayne Inc,Ohio,Aisha Rahman,New,2023-10-14,Met at the spring trade show
+100935,Zoe,Cohen,zoe.cohen935@globex.example,Globex Inc,Florida,Marcus Lee,Unsubscribed,2024-06-09,
+100936,Mia,Smith,mia.smith936@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Customer,2023-06-14,
+100937,Noah,Cohen,noah.cohen937@umbrella.example,Umbrella Inc,Washington,Marcus Lee,New,2024-02-04,
+100938,Ethan,Smith,ethan.smith938@initech.example,Initech Inc,California,Aisha Rahman,Unsubscribed,2023-12-05,Met at the spring trade show
+100939,Ava,Nguyen,ava.nguyen939@stark.example,Stark Inc,Colorado,Aisha Rahman,Qualified,2023-06-15,"Asked for a quote, call back Friday"
+100940,Ivan,Lopez,ivan.lopez940@hooli.example,Hooli Inc,New York,Marcus Lee,Customer,2023-06-30,Met at the spring trade show
+100941,Lena,Nguyen,lena.nguyen941@acme.example,Acme Inc,Texas,Sofia Reyes,Qualified,2024-05-10,
+100942,Liam,Lopez,liam.lopez942@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Unsubscribed,2023-09-20,"Prefers email,
+not phone"
+100943,Zoe,Nguyen,zoe.nguyen943@globex.example,Globex LLC,Florida,Aisha Rahman,Customer,2024-04-10,
+100944,Mia,Khan,mia.khan944@northwind.example,Northwind Ltd,Illinois,Tom Becker,Qualified,2023-11-25,"Prefers email,
+not phone"
+100945,Noah,Cohen,noah.cohen945@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Qualified,2023-06-17,"Wants ""annual plan"" pricing"
+100946,Liam,Brown,liam.brown946@initech.example,Initech Inc,California,Sofia Reyes,Customer,2023-12-29,"Prefers email,
+not phone"
+100947,Zoe,Wright,zoe.wright947@stark.example,Stark LLC,Colorado,Aisha Rahman,Qualified,2023-02-27,Met at the spring trade show
+100948,Ivan,Lopez,ivan.lopez948@hooli.example,Hooli Inc,New York,Aisha Rahman,Customer,2023-07-12,
+100949,Hana,Silva,hana.silva949@acme.example,Acme Inc,Texas,Tom Becker,Qualified,2024-03-11,Met at the spring trade show
+100950,Ethan,Khan,ethan.khan950@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Unsubscribed,2023-03-08,"Asked for a quote, call back Friday"
+100951,Ava,Nguyen,ava.nguyen951@globex.example,Globex Inc,Florida,Tom Becker,Contacted,2023-07-09,Met at the spring trade show
+100952,Omar,Lopez,omar.lopez952@northwind.example,Northwind Inc,Illinois,Marcus Lee,Unsubscribed,2023-06-14,Met at the spring trade show
+100953,Lena,Wright,lena.wright953@umbrella.example,Umbrella Ltd,Washington,Tom Becker,New,2023-05-16,"Prefers email,
+not phone"
+100954,Ethan,Muller,ethan.muller954@initech.example,Initech Ltd,California,Tom Becker,Qualified,2024-05-09,
+100955,Priya,Wright,priya.wright955@stark.example,Stark Inc,Colorado,Sofia Reyes,New,2023-07-01,"Prefers email,
+not phone"
+100956,Ivan,Smith,ivan.smith956@hooli.example,Hooli Inc,New York,Marcus Lee,Customer,2024-04-09,"Prefers email,
+not phone"
+100957,Noah,Silva,noah.silva957@acme.example,Acme Inc,Texas,Aisha Rahman,Unsubscribed,2023-04-30,
+100958,Liam,Brown,liam.brown958@wayne.example,Wayne Inc,Ohio,Marcus Lee,New,2023-06-16,Met at the spring trade show
+100959,Ava,Nguyen,ava.nguyen959@globex.example,Globex Ltd,Florida,Aisha Rahman,New,2023-07-29,"Wants ""annual plan"" pricing"
+100960,Mia,Khan,mia.khan960@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Customer,2023-05-05,
+100961,Noah,Wright,noah.wright961@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Unsubscribed,2023-12-02,
+100962,Ethan,Khan,ethan.khan962@initech.example,Initech Inc,California,Marcus Lee,Unsubscribed,2023-02-16,
+100963,Zoe,Wright,zoe.wright963@stark.example,Stark LLC,Colorado,Marcus Lee,Customer,2023-09-27,
+100964,Ivan,Muller,ivan.muller964@hooli.example,Hooli Inc,New York,Sofia Reyes,Unsubscribed,2024-05-31,"Prefers email,
+not phone"
+100965,Hana,Garcia,hana.garcia965@acme.example,Acme Inc,Texas,Marcus Lee,New,2023-04-22,
+100966,Diego,Muller,diego.muller966@wayne.example,Wayne Ltd,Ohio,Sofia Reyes,Customer,2023-10-14,"Wants ""annual plan"" pricing"
+100967,Priya,Nguyen,priya.nguyen967@globex.example,Globex LLC,Florida,Sofia Reyes,Qualified,2023-11-26,"Asked for a quote, call back Friday"
+100968,Ivan,Muller,ivan.muller968@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Contacted,2024-04-25,Met at the spring trade show
+100969,Lena,Nguyen,lena.nguyen969@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Customer,2023-04-26,
+100970,Liam,Brown,liam.brown970@initech.example,Initech Inc,California,Aisha Rahman,Unsubscribed,2024-01-18,Met at the spring trade show
+100971,Priya,Wright,priya.wright971@stark.example,Stark Inc,Colorado,Sofia Reyes,Unsubscribed,2023-06-19,
+100972,Omar,Smith,omar.smith972@hooli.example,Hooli Inc,New York,Dana Whitfield,Unsubscribed,2023-11-05,"Asked for a quote, call back Friday"
+100973,Hana,Cohen,hana.cohen973@acme.example,Acme LLC,Texas,Tom Becker,New,2023-09-21,
+100974,Ethan,Lopez,ethan.lopez974@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Contacted,2023-08-03,"Wants ""annual plan"" pricing"
+100975,Zoe,Nguyen,zoe.nguyen975@globex.example,Globex Inc,Florida,Aisha Rahman,New,2023-05-14,"Prefers email,
+not phone"
+100976,Ivan,Khan,ivan.khan976@northwind.example,Northwind Ltd,Illinois,Tom Becker,Unsubscribed,2024-04-01,
+100977,Noah,Nguyen,noah.nguyen977@umbrella.example,Umbrella Inc,Washington,Tom Becker,Customer,2023-10-31,Met at the spring trade show
+100978,Diego,Brown,diego.brown978@initech.example,Initech Inc,California,Dana Whitfield,Qualified,2023-12-21,"Prefers email,
+not phone"
+100979,Ava,Cohen,ava.cohen979@stark.example,Stark LLC,Colorado,Dana Whitfield,Customer,2024-06-05,"Prefers email,
+not phone"
+100980,Mia,Muller,mia.muller980@hooli.example,Hooli Ltd,New York,Tom Becker,Customer,2024-03-16,"Wants ""annual plan"" pricing"
+100981,Noah,Nguyen,noah.nguyen981@acme.example,Acme Ltd,Texas,Sofia Reyes,Unsubscribed,2023-02-05,"Asked for a quote, call back Friday"
+100982,Liam,Lopez,liam.lopez982@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Unsubscribed,2024-02-23,"Asked for a quote, call back Friday"
+100983,Priya,Cohen,priya.cohen983@globex.example,Globex LLC,Florida,Marcus Lee,New,2023-01-06,"Asked for a quote, call back Friday"
+100984,Omar,Brown,omar.brown984@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Qualified,2023-01-17,Met at the spring trade show
+100985,Hana,Garcia,hana.garcia985@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Customer,2023-12-30,Met at the spring trade show
+100986,Ethan,Smith,ethan.smith986@initech.example,Initech Ltd,California,Marcus Lee,Customer,2023-11-19,"Asked for a quote, call back Friday"
+100987,Priya,Silva,priya.silva987@stark.example,Stark Inc,Colorado,Dana Whitfield,Qualified,2023-04-20,
+100988,Ivan,Smith,ivan.smith988@hooli.example,Hooli Ltd,New York,Sofia Reyes,Customer,2023-05-05,"Wants ""annual plan"" pricing"
+100989,Noah,Garcia,noah.garcia989@acme.example,Acme Ltd,Texas,Sofia Reyes,New,2023-12-14,Met at the spring trade show
+100990,Ethan,Khan,ethan.khan990@wayne.example,Wayne Ltd,Ohio,Tom Becker,Customer,2023-03-08,"Asked for a quote, call back Friday"
+100991,Priya,Wright,priya.wright991@globex.example,Globex Ltd,Florida,Marcus Lee,Unsubscribed,2023-10-13,
+100992,Omar,Brown,omar.brown992@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Customer,2024-06-12,Met at the spring trade show
+100993,Lena,Silva,lena.silva993@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,New,2023-01-12,Met at the spring trade show
+100994,Diego,Smith,diego.smith994@initech.example,Initech Inc,California,Dana Whitfield,New,2024-05-13,"Prefers email,
+not phone"
+100995,Priya,Wright,priya.wright995@stark.example,Stark LLC,Colorado,Tom Becker,Qualified,2023-03-07,"Prefers email,
+not phone"
+100996,Mia,Smith,mia.smith996@hooli.example,Hooli Ltd,New York,Marcus Lee,Qualified,2024-06-12,
+100997,Hana,Garcia,hana.garcia997@acme.example,Acme LLC,Texas,Marcus Lee,New,2023-09-05,"Wants ""annual plan"" pricing"
+100998,Ethan,Brown,ethan.brown998@wayne.example,Wayne Inc,Ohio,Aisha Rahman,Qualified,2023-03-28,
+100999,Priya,Garcia,priya.garcia999@globex.example,Globex Ltd,Florida,Tom Becker,Unsubscribed,2023-07-09,"Wants ""annual plan"" pricing"
+101000,Ivan,Lopez,ivan.lopez1000@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Contacted,2024-05-23,"Prefers email,
+not phone"
+101001,Noah,Silva,noah.silva1001@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,Customer,2023-02-13,"Prefers email,
+not phone"
+101002,Ethan,Muller,ethan.muller1002@initech.example,Initech Inc,California,Tom Becker,Unsubscribed,2023-06-12,
+101003,Ava,Nguyen,ava.nguyen1003@stark.example,Stark Inc,Colorado,Aisha Rahman,Unsubscribed,2024-03-05,"Prefers email,
+not phone"
+101004,Mia,Lopez,mia.lopez1004@hooli.example,Hooli Ltd,New York,Dana Whitfield,Customer,2024-05-15,"Asked for a quote, call back Friday"
+101005,Lena,Wright,lena.wright1005@acme.example,Acme Ltd,Texas,Marcus Lee,Contacted,2023-03-05,"Wants ""annual plan"" pricing"
+101006,Ethan,Muller,ethan.muller1006@wayne.example,Wayne Inc,Ohio,Aisha Rahman,New,2023-11-19,"Wants ""annual plan"" pricing"
+101007,Priya,Garcia,priya.garcia1007@globex.example,Globex Inc,Florida,Marcus Lee,New,2023-07-09,"Prefers email,
+not phone"
+101008,Ivan,Lopez,ivan.lopez1008@northwind.example,Northwind Inc,Illinois,Marcus Lee,New,2023-05-01,"Prefers email,
+not phone"
+101009,Noah,Garcia,noah.garcia1009@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Contacted,2023-01-04,"Wants ""annual plan"" pricing"
+101010,Diego,Lopez,diego.lopez1010@initech.example,Initech Inc,California,Tom Becker,New,2023-01-03,
+101011,Zoe,Garcia,zoe.garcia1011@stark.example,Stark Ltd,Colorado,Tom Becker,Contacted,2023-01-18,"Prefers email,
+not phone"
+101012,Mia,Muller,mia.muller1012@hooli.example,Hooli Ltd,New York,Dana Whitfield,Qualified,2023-04-23,
+101013,Hana,Garcia,hana.garcia1013@acme.example,Acme LLC,Texas,Tom Becker,Contacted,2023-05-12,
+101014,Ethan,Lopez,ethan.lopez1014@wayne.example,Wayne Inc,Ohio,Sofia Reyes,Contacted,2023-06-28,"Asked for a quote, call back Friday"
+101015,Priya,Nguyen,priya.nguyen1015@globex.example,Globex Ltd,Florida,Tom Becker,Qualified,2024-06-05,"Asked for a quote, call back Friday"
+101016,Omar,Lopez,omar.lopez1016@northwind.example,Northwind LLC,Illinois,Tom Becker,Qualified,2023-03-14,"Prefers email,
+not phone"
+101017,Noah,Silva,noah.silva1017@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Unsubscribed,2023-10-31,
+101018,Diego,Khan,diego.khan1018@initech.example,Initech Inc,California,Marcus Lee,Unsubscribed,2024-01-18,Met at the spring trade show
+101019,Priya,Nguyen,priya.nguyen1019@stark.example,Stark Inc,Colorado,Tom Becker,Contacted,2023-03-03,
+101020,Ivan,Lopez,ivan.lopez1020@hooli.example,Hooli Inc,New York,Dana Whitfield,Customer,2023-06-02,"Wants ""annual plan"" pricing"
+101021,Noah,Garcia,noah.garcia1021@acme.example,Acme Ltd,Texas,Tom Becker,Unsubscribed,2023-03-09,"Prefers email,
+not phone"
+101022,Ethan,Smith,ethan.smith1022@wayne.example,Wayne LLC,Ohio,Aisha Rahman,Unsubscribed,2023-06-08,
+101023,Priya,Wright,priya.wright1023@globex.example,Globex Ltd,Florida,Aisha Rahman,Contacted,2024-01-21,Met at the spring trade show
+101024,Ivan,Muller,ivan.muller1024@northwind.example,Northwind Ltd,Illinois,Dana Whitfield,Customer,2023-03-14,"Asked for a quote, call back Friday"
+101025,Lena,Silva,lena.silva1025@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Customer,2023-09-13,"Asked for a quote, call back Friday"
+101026,Liam,Khan,liam.khan1026@initech.example,Initech Ltd,California,Aisha Rahman,Unsubscribed,2023-12-13,Met at the spring trade show
+101027,Priya,Wright,priya.wright1027@stark.example,Stark LLC,Colorado,Dana Whitfield,New,2024-05-16,
+101028,Ivan,Lopez,ivan.lopez1028@hooli.example,Hooli Ltd,New York,Tom Becker,New,2023-09-06,
+101029,Lena,Silva,lena.silva1029@acme.example,Acme Ltd,Texas,Marcus Lee,Qualified,2023-01-28,Met at the spring trade show
+101030,Liam,Muller,liam.muller1030@wayne.example,Wayne Inc,Ohio,Tom Becker,Unsubscribed,2024-04-27,"Wants ""annual plan"" pricing"
+101031,Ava,Silva,ava.silva1031@globex.example,Globex Inc,Florida,Dana Whitfield,Unsubscribed,2023-05-22,
+101032,Mia,Smith,mia.smith1032@northwind.example,Northwind LLC,Illinois,Sofia Reyes,New,2024-05-03,"Asked for a quote, call back Friday"
+101033,Lena,Silva,lena.silva1033@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,Unsubscribed,2023-01-24,
+101034,Ethan,Khan,ethan.khan1034@initech.example,Initech Inc,California,Sofia Reyes,Unsubscribed,2023-12-13,
+101035,Priya,Garcia,priya.garcia1035@stark.example,Stark Inc,Colorado,Dana Whitfield,Unsubscribed,2023-08-06,Met at the spring trade show
+101036,Mia,Brown,mia.brown1036@hooli.example,Hooli LLC,New York,Marcus Lee,Unsubscribed,2023-04-23,"Wants ""annual plan"" pricing"
+101037,Hana,Cohen,hana.cohen1037@acme.example,Acme LLC,Texas,Tom Becker,Qualified,2023-09-25,
+101038,Ethan,Lopez,ethan.lopez1038@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Unsubscribed,2023-05-15,"Asked for a quote, call back Friday"
+101039,Zoe,Garcia,zoe.garcia1039@globex.example,Globex Ltd,Florida,Aisha Rahman,New,2024-04-30,"Prefers email,
+not phone"
+101040,Omar,Khan,omar.khan1040@northwind.example,Northwind LLC,Illinois,Tom Becker,New,2023-03-26,
+101041,Noah,Garcia,noah.garcia1041@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,New,2024-04-24,
+101042,Ethan,Brown,ethan.brown1042@initech.example,Initech Inc,California,Tom Becker,New,2024-03-26,Met at the spring trade show
+101043,Ava,Garcia,ava.garcia1043@stark.example,Stark Ltd,Colorado,Marcus Lee,Qualified,2024-02-06,"Wants ""annual plan"" pricing"
+101044,Omar,Smith,omar.smith1044@hooli.example,Hooli Ltd,New York,Aisha Rahman,Qualified,2023-12-19,
+101045,Lena,Garcia,lena.garcia1045@acme.example,Acme Inc,Texas,Dana Whitfield,Unsubscribed,2023-05-24,"Prefers email,
+not phone"
+101046,Ethan,Lopez,ethan.lopez1046@wayne.example,Wayne Inc,Ohio,Sofia Reyes,New,2023-04-09,
+101047,Priya,Nguyen,priya.nguyen1047@globex.example,Globex Ltd,Florida,Sofia Reyes,Customer,2024-04-06,"Prefers email,
+not phone"
+101048,Mia,Lopez,mia.lopez1048@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Customer,2023-07-28,"Asked for a quote, call back Friday"
+101049,Noah,Garcia,noah.garcia1049@umbrella.example,Umbrella Ltd,Washington,Marcus Lee,Customer,2023-05-08,
+101050,Liam,Muller,liam.muller1050@initech.example,Initech Ltd,California,Marcus Lee,Contacted,2024-05-17,
+101051,Ava,Silva,ava.silva1051@stark.example,Stark LLC,Colorado,Marcus Lee,New,2024-06-05,"Asked for a quote, call back Friday"
+101052,Omar,Lopez,omar.lopez1052@hooli.example,Hooli Ltd,New York,Tom Becker,Contacted,2024-03-24,
+101053,Lena,Nguyen,lena.nguyen1053@acme.example,Acme Ltd,Texas,Dana Whitfield,Contacted,2023-12-22,"Wants ""annual plan"" pricing"
+101054,Diego,Khan,diego.khan1054@wayne.example,Wayne Inc,Ohio,Tom Becker,Unsubscribed,2024-01-06,"Prefers email,
+not phone"
+101055,Zoe,Nguyen,zoe.nguyen1055@globex.example,Globex Inc,Florida,Aisha Rahman,Customer,2024-04-22,
+101056,Mia,Brown,mia.brown1056@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Qualified,2024-03-08,
+101057,Hana,Silva,hana.silva1057@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,Qualified,2023-02-01,
+101058,Diego,Khan,diego.khan1058@initech.example,Initech LLC,California,Tom Becker,New,2023-01-15,Met at the spring trade show
+101059,Zoe,Silva,zoe.silva1059@stark.example,Stark Inc,Colorado,Aisha Rahman,Contacted,2023-02-27,Met at the spring trade show
+101060,Ivan,Muller,ivan.muller1060@hooli.example,Hooli Inc,New York,Tom Becker,Qualified,2024-04-17,"Wants ""annual plan"" pricing"
+101061,Noah,Wright,noah.wright1061@acme.example,Acme Inc,Texas,Tom Becker,Customer,2024-01-23,"Prefers email,
+not phone"
+101062,Liam,Lopez,liam.lopez1062@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Qualified,2023-04-05,"Prefers email,
+not phone"
+101063,Zoe,Wright,zoe.wright1063@globex.example,Globex LLC,Florida,Sofia Reyes,Contacted,2023-05-22,Met at the spring trade show
+101064,Omar,Khan,omar.khan1064@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Unsubscribed,2024-02-05,
+101065,Noah,Cohen,noah.cohen1065@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Unsubscribed,2024-05-02,Met at the spring trade show
+101066,Ethan,Brown,ethan.brown1066@initech.example,Initech Inc,California,Aisha Rahman,Qualified,2023-11-11,
+101067,Priya,Nguyen,priya.nguyen1067@stark.example,Stark Ltd,Colorado,Marcus Lee,Contacted,2023-06-03,
+101068,Ivan,Khan,ivan.khan1068@hooli.example,Hooli Inc,New York,Tom Becker,Contacted,2023-10-12,Met at the spring trade show
+101069,Lena,Silva,lena.silva1069@acme.example,Acme LLC,Texas,Dana Whitfield,Qualified,2023-12-06,"Asked for a quote, call back Friday"
+101070,Ethan,Lopez,ethan.lopez1070@wayne.example,Wayne LLC,Ohio,Tom Becker,Unsubscribed,2023-09-24,
+101071,Ava,Cohen,ava.cohen1071@globex.example,Globex Inc,Florida,Dana Whitfield,Unsubscribed,2024-04-30,"Prefers email,
+not phone"
+101072,Ivan,Lopez,ivan.lopez1072@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Unsubscribed,2023-08-21,
+101073,Hana,Silva,hana.silva1073@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Customer,2024-01-11,
+101074,Diego,Khan,diego.khan1074@initech.example,Initech Ltd,California,Tom Becker,Contacted,2024-04-23,"Wants ""annual plan"" pricing"
+101075,Priya,Silva,priya.silva1075@stark.example,Stark LLC,Colorado,Marcus Lee,Customer,2024-02-06,"Wants ""annual plan"" pricing"
+101076,Ivan,Brown,ivan.brown1076@hooli.example,Hooli Inc,New York,Marcus Lee,Unsubscribed,2023-08-17,"Wants ""annual plan"" pricing"
+101077,Noah,Silva,noah.silva1077@acme.example,Acme Ltd,Texas,Marcus Lee,Contacted,2023-10-11,"Wants ""annual plan"" pricing"
+101078,Diego,Muller,diego.muller1078@wayne.example,Wayne LLC,Ohio,Marcus Lee,Customer,2024-03-26,"Wants ""annual plan"" pricing"
+101079,Priya,Silva,priya.silva1079@globex.example,Globex Inc,Florida,Dana Whitfield,Qualified,2023-01-14,"Wants ""annual plan"" pricing"
+101080,Omar,Lopez,omar.lopez1080@northwind.example,Northwind Inc,Illinois,Tom Becker,Qualified,2024-05-19,"Asked for a quote, call back Friday"
+101081,Hana,Wright,hana.wright1081@umbrella.example,Umbrella Inc,Washington,Dana Whitfield,New,2023-05-24,Met at the spring trade show
+101082,Ethan,Brown,ethan.brown1082@initech.example,Initech Ltd,California,Tom Becker,Qualified,2024-01-22,
+101083,Zoe,Wright,zoe.wright1083@stark.example,Stark Inc,Colorado,Tom Becker,New,2023-01-06,"Wants ""annual plan"" pricing"
+101084,Omar,Muller,omar.muller1084@hooli.example,Hooli LLC,New York,Sofia Reyes,Unsubscribed,2024-06-20,
+101085,Lena,Cohen,lena.cohen1085@acme.example,Acme Ltd,Texas,Marcus Lee,Qualified,2023-10-27,
+101086,Ethan,Lopez,ethan.lopez1086@wayne.example,Wayne Ltd,Ohio,Tom Becker,New,2023-06-04,Met at the spring trade show
+101087,Zoe,Wright,zoe.wright1087@globex.example,Globex Inc,Florida,Aisha Rahman,Contacted,2023-05-22,Met at the spring trade show
+101088,Omar,Lopez,omar.lopez1088@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,New,2024-04-17,
+101089,Lena,Cohen,lena.cohen1089@umbrella.example,Umbrella Ltd,Washington,Tom Becker,Unsubscribed,2024-06-03,
+101090,Liam,Muller,liam.muller1090@initech.example,Initech Ltd,California,Marcus Lee,Unsubscribed,2023-07-06,"Wants ""annual plan"" pricing"
+101091,Ava,Cohen,ava.cohen1091@stark.example,Stark LLC,Colorado,Marcus Lee,Contacted,2023-04-12,"Asked for a quote, call back Friday"
+101092,Omar,Khan,omar.khan1092@hooli.example,Hooli Ltd,New York,Aisha Rahman,Qualified,2023-01-05,
+101093,Lena,Silva,lena.silva1093@acme.example,Acme Inc,Texas,Aisha Rahman,Contacted,2023-07-15,"Wants ""annual plan"" pricing"
+101094,Ethan,Brown,ethan.brown1094@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,Qualified,2023-06-08,
+101095,Priya,Nguyen,priya.nguyen1095@globex.example,Globex Ltd,Florida,Tom Becker,Unsubscribed,2024-03-29,"Asked for a quote, call back Friday"
+101096,Omar,Brown,omar.brown1096@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Contacted,2023-12-11,
+101097,Noah,Cohen,noah.cohen1097@umbrella.example,Umbrella Inc,Washington,Aisha Rahman,Unsubscribed,2024-04-04,"Wants ""annual plan"" pricing"
+101098,Liam,Smith,liam.smith1098@initech.example,Initech LLC,California,Aisha Rahman,Customer,2023-04-01,"Wants ""annual plan"" pricing"
+101099,Zoe,Wright,zoe.wright1099@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2023-02-15,
+101100,Mia,Brown,mia.brown1100@hooli.example,Hooli Ltd,New York,Sofia Reyes,Contacted,2024-01-24,
+101101,Noah,Garcia,noah.garcia1101@acme.example,Acme LLC,Texas,Marcus Lee,Qualified,2024-03-31,
+101102,Ethan,Brown,ethan.brown1102@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Contacted,2023-08-31,"Prefers email,
+not phone"
+101103,Priya,Wright,priya.wright1103@globex.example,Globex Inc,Florida,Tom Becker,Contacted,2023-04-28,"Prefers email,
+not phone"
+101104,Mia,Brown,mia.brown1104@northwind.example,Northwind Ltd,Illinois,Tom Becker,New,2023-04-19,Met at the spring trade show
+101105,Lena,Garcia,lena.garcia1105@umbrella.example,Umbrella LLC,Washington,Marcus Lee,Qualified,2024-04-20,Met at the spring trade show
+101106,Ethan,Khan,ethan.khan1106@initech.example,Initech LLC,California,Sofia Reyes,New,2023-12-25,"Prefers email,
+not phone"
+101107,Priya,Cohen,priya.cohen1107@stark.example,Stark LLC,Colorado,Aisha Rahman,Unsubscribed,2023-09-07,"Prefers email,
+not phone"
+101108,Mia,Smith,mia.smith1108@hooli.example,Hooli Inc,New York,Marcus Lee,New,2023-02-18,
+101109,Noah,Wright,noah.wright1109@acme.example,Acme Ltd,Texas,Marcus Lee,Qualified,2023-08-28,"Wants ""annual plan"" pricing"
+101110,Ethan,Smith,ethan.smith1110@wayne.example,Wayne LLC,Ohio,Tom Becker,Customer,2023-12-09,"Prefers email,
+not phone"
+101111,Zoe,Wright,zoe.wright1111@globex.example,Globex Ltd,Florida,Sofia Reyes,Qualified,2024-01-01,Met at the spring trade show
+101112,Omar,Khan,omar.khan1112@northwind.example,Northwind Inc,Illinois,Aisha Rahman,New,2023-01-05,
+101113,Noah,Silva,noah.silva1113@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,New,2023-01-20,Met at the spring trade show
+101114,Ethan,Smith,ethan.smith1114@initech.example,Initech Ltd,California,Aisha Rahman,Customer,2023-03-12,"Wants ""annual plan"" pricing"
+101115,Zoe,Nguyen,zoe.nguyen1115@stark.example,Stark Ltd,Colorado,Aisha Rahman,Customer,2024-01-21,
+101116,Mia,Smith,mia.smith1116@hooli.example,Hooli LLC,New York,Tom Becker,Unsubscribed,2023-11-29,
+101117,Noah,Cohen,noah.cohen1117@acme.example,Acme Inc,Texas,Marcus Lee,Unsubscribed,2024-04-12,"Prefers email,
+not phone"
+101118,Ethan,Brown,ethan.brown1118@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Qualified,2024-05-09,
+101119,Priya,Wright,priya.wright1119@globex.example,Globex Ltd,Florida,Sofia Reyes,Unsubscribed,2023-09-23,"Wants ""annual plan"" pricing"
+101120,Omar,Smith,omar.smith1120@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Unsubscribed,2023-09-18,
+101121,Lena,Garcia,lena.garcia1121@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Customer,2024-04-28,"Asked for a quote, call back Friday"
+101122,Liam,Smith,liam.smith1122@initech.example,Initech Inc,California,Dana Whitfield,Unsubscribed,2024-05-05,"Wants ""annual plan"" pricing"
+101123,Priya,Wright,priya.wright1123@stark.example,Stark Ltd,Colorado,Aisha Rahman,Contacted,2023-04-24,"Asked for a quote, call back Friday"
+101124,Ivan,Brown,ivan.brown1124@hooli.example,Hooli LLC,New York,Tom Becker,Unsubscribed,2023-07-16,
+101125,Noah,Cohen,noah.cohen1125@acme.example,Acme Ltd,Texas,Sofia Reyes,Customer,2023-07-11,"Wants ""annual plan"" pricing"
+101126,Liam,Brown,liam.brown1126@wayne.example,Wayne Ltd,Ohio,Dana Whitfield,Unsubscribed,2023-10-02,"Asked for a quote, call back Friday"
+101127,Zoe,Cohen,zoe.cohen1127@globex.example,Globex Inc,Florida,Aisha Rahman,Contacted,2023-07-01,"Asked for a quote, call back Friday"
+101128,Mia,Muller,mia.muller1128@northwind.example,Northwind Ltd,Illinois,Marcus Lee,Unsubscribed,2023-03-26,"Prefers email,
+not phone"
+101129,Noah,Wright,noah.wright1129@umbrella.example,Umbrella LLC,Washington,Dana Whitfield,Customer,2024-04-28,
+101130,Liam,Muller,liam.muller1130@initech.example,Initech Inc,California,Aisha Rahman,Contacted,2024-02-23,"Wants ""annual plan"" pricing"
+101131,Zoe,Cohen,zoe.cohen1131@stark.example,Stark Ltd,Colorado,Sofia Reyes,Contacted,2023-07-17,
+101132,Mia,Brown,mia.brown1132@hooli.example,Hooli Ltd,New York,Tom Becker,New,2023-07-08,
+101133,Noah,Cohen,noah.cohen1133@acme.example,Acme LLC,Texas,Aisha Rahman,New,2024-02-28,Met at the spring trade show
+101134,Ethan,Lopez,ethan.lopez1134@wayne.example,Wayne Inc,Ohio,Marcus Lee,Contacted,2023-04-25,"Asked for a quote, call back Friday"
+101135,Priya,Garcia,priya.garcia1135@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2024-01-17,"Prefers email,
+not phone"
+101136,Mia,Lopez,mia.lopez1136@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Customer,2024-06-20,"Wants ""annual plan"" pricing"
+101137,Noah,Wright,noah.wright1137@umbrella.example,Umbrella Ltd,Washington,Aisha Rahman,Contacted,2023-08-16,"Asked for a quote, call back Friday"
+101138,Liam,Smith,liam.smith1138@initech.example,Initech Inc,California,Marcus Lee,Customer,2023-11-07,"Asked for a quote, call back Friday"
+101139,Zoe,Cohen,zoe.cohen1139@stark.example,Stark Inc,Colorado,Aisha Rahman,New,2023-10-17,"Asked for a quote, call back Friday"
+101140,Mia,Muller,mia.muller1140@hooli.example,Hooli LLC,New York,Dana Whitfield,Unsubscribed,2023-02-22,
+101141,Lena,Silva,lena.silva1141@acme.example,Acme Ltd,Texas,Sofia Reyes,Qualified,2023-09-13,"Asked for a quote, call back Friday"
+101142,Diego,Khan,diego.khan1142@wayne.example,Wayne Inc,Ohio,Tom Becker,Contacted,2023-12-01,Met at the spring trade show
+101143,Zoe,Nguyen,zoe.nguyen1143@globex.example,Globex Inc,Florida,Tom Becker,Customer,2024-04-10,Met at the spring trade show
+101144,Mia,Brown,mia.brown1144@northwind.example,Northwind Ltd,Illinois,Aisha Rahman,Qualified,2023-12-11,"Asked for a quote, call back Friday"
+101145,Noah,Nguyen,noah.nguyen1145@umbrella.example,Umbrella Inc,Washington,Tom Becker,Contacted,2023-11-24,"Wants ""annual plan"" pricing"
+101146,Liam,Muller,liam.muller1146@initech.example,Initech Inc,California,Dana Whitfield,Customer,2023-01-07,
+101147,Zoe,Cohen,zoe.cohen1147@stark.example,Stark Ltd,Colorado,Dana Whitfield,Unsubscribed,2024-02-06,
+101148,Omar,Khan,omar.khan1148@hooli.example,Hooli LLC,New York,Sofia Reyes,Qualified,2023-08-09,"Wants ""annual plan"" pricing"
+101149,Hana,Nguyen,hana.nguyen1149@acme.example,Acme LLC,Texas,Sofia Reyes,Qualified,2024-01-03,
+101150,Diego,Khan,diego.khan1150@wayne.example,Wayne Ltd,Ohio,Aisha Rahman,New,2023-10-06,
+101151,Priya,Garcia,priya.garcia1151@globex.example,Globex Inc,Florida,Sofia Reyes,Contacted,2023-12-12,
+101152,Mia,Khan,mia.khan1152@northwind.example,Northwind Inc,Illinois,Tom Becker,Unsubscribed,2024-06-12,
+101153,Noah,Cohen,noah.cohen1153@umbrella.example,Umbrella Inc,Washington,Sofia Reyes,New,2023-05-16,"Prefers email,
+not phone"
+101154,Liam,Khan,liam.khan1154@initech.example,Initech LLC,California,Aisha Rahman,Customer,2023-10-02,
+101155,Priya,Garcia,priya.garcia1155@stark.example,Stark Ltd,Colorado,Sofia Reyes,Customer,2024-01-13,"Prefers email,
+not phone"
+101156,Omar,Brown,omar.brown1156@hooli.example,Hooli LLC,New York,Dana Whitfield,Unsubscribed,2023-01-21,"Asked for a quote, call back Friday"
+101157,Noah,Cohen,noah.cohen1157@acme.example,Acme Ltd,Texas,Dana Whitfield,Unsubscribed,2023-10-07,"Wants ""annual plan"" pricing"
+101158,Ethan,Lopez,ethan.lopez1158@wayne.example,Wayne LLC,Ohio,Marcus Lee,New,2023-07-06,"Prefers email,
+not phone"
+101159,Priya,Garcia,priya.garcia1159@globex.example,Globex Inc,Florida,Aisha Rahman,Qualified,2024-05-24,Met at the spring trade show
+101160,Ivan,Brown,ivan.brown1160@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,New,2023-07-16,
+101161,Lena,Cohen,lena.cohen1161@umbrella.example,Umbrella LLC,Washington,Tom Becker,Qualified,2023-11-08,Met at the spring trade show
+101162,Ethan,Lopez,ethan.lopez1162@initech.example,Initech Ltd,California,Tom Becker,Customer,2024-01-10,"Asked for a quote, call back Friday"
+101163,Zoe,Nguyen,zoe.nguyen1163@stark.example,Stark LLC,Colorado,Marcus Lee,Contacted,2023-12-04,"Prefers email,
+not phone"
+101164,Mia,Brown,mia.brown1164@hooli.example,Hooli Ltd,New York,Tom Becker,Customer,2023-08-17,Met at the spring trade show
+101165,Lena,Cohen,lena.cohen1165@acme.example,Acme Inc,Texas,Aisha Rahman,Customer,2023-03-05,"Wants ""annual plan"" pricing"
+101166,Diego,Smith,diego.smith1166@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Qualified,2023-03-16,"Asked for a quote, call back Friday"
+101167,Ava,Nguyen,ava.nguyen1167@globex.example,Globex Ltd,Florida,Dana Whitfield,Contacted,2023-04-28,
+101168,Omar,Lopez,omar.lopez1168@northwind.example,Northwind Ltd,Illinois,Sofia Reyes,Unsubscribed,2024-01-16,"Asked for a quote, call back Friday"
+101169,Lena,Wright,lena.wright1169@umbrella.example,Umbrella Ltd,Washington,Sofia Reyes,New,2023-05-20,"Wants ""annual plan"" pricing"
+101170,Diego,Muller,diego.muller1170@initech.example,Initech Ltd,California,Dana Whitfield,Customer,2023-07-18,"Prefers email,
+not phone"
+101171,Ava,Garcia,ava.garcia1171@stark.example,Stark Ltd,Colorado,Aisha Rahman,Contacted,2024-03-13,"Asked for a quote, call back Friday"
+101172,Omar,Brown,omar.brown1172@hooli.example,Hooli Ltd,New York,Tom Becker,Unsubscribed,2023-04-11,Met at the spring trade show
+101173,Hana,Silva,hana.silva1173@acme.example,Acme Inc,Texas,Tom Becker,New,2024-05-30,"Wants ""annual plan"" pricing"
+101174,Liam,Lopez,liam.lopez1174@wayne.example,Wayne LLC,Ohio,Tom Becker,New,2023-12-21,"Prefers email,
+not phone"
+101175,Ava,Garcia,ava.garcia1175@globex.example,Globex LLC,Florida,Sofia Reyes,Contacted,2023-12-04,"Prefers email,
+not phone"
+101176,Ivan,Brown,ivan.brown1176@northwind.example,Northwind Inc,Illinois,Aisha Rahman,Contacted,2024-03-04,Met at the spring trade show
+101177,Noah,Garcia,noah.garcia1177@umbrella.example,Umbrella Inc,Washington,Tom Becker,Unsubscribed,2023-11-04,Met at the spring trade show
+101178,Diego,Brown,diego.brown1178@initech.example,Initech Inc,California,Aisha Rahman,Customer,2024-05-29,"Wants ""annual plan"" pricing"
+101179,Ava,Silva,ava.silva1179@stark.example,Stark Inc,Colorado,Sofia Reyes,Unsubscribed,2024-01-13,
+101180,Omar,Brown,omar.brown1180@hooli.example,Hooli Ltd,New York,Aisha Rahman,Qualified,2023-10-12,
+101181,Hana,Wright,hana.wright1181@acme.example,Acme LLC,Texas,Marcus Lee,Contacted,2024-03-23,
+101182,Diego,Muller,diego.muller1182@wayne.example,Wayne Inc,Ohio,Marcus Lee,Unsubscribed,2024-04-11,"Prefers email,
+not phone"
+101183,Ava,Silva,ava.silva1183@globex.example,Globex Ltd,Florida,Marcus Lee,Contacted,2024-02-22,"Wants ""annual plan"" pricing"
+101184,Mia,Lopez,mia.lopez1184@northwind.example,Northwind LLC,Illinois,Aisha Rahman,Customer,2023-02-18,
+101185,Lena,Silva,lena.silva1185@umbrella.example,Umbrella Ltd,Washington,Dana Whitfield,Contacted,2024-05-26,"Wants ""annual plan"" pricing"
+101186,Liam,Lopez,liam.lopez1186@initech.example,Initech Inc,California,Marcus Lee,Unsubscribed,2024-03-30,
+101187,Priya,Silva,priya.silva1187@stark.example,Stark LLC,Colorado,Sofia Reyes,Customer,2023-02-27,
+101188,Mia,Brown,mia.brown1188@hooli.example,Hooli LLC,New York,Dana Whitfield,Unsubscribed,2024-01-16,"Asked for a quote, call back Friday"
+101189,Hana,Silva,hana.silva1189@acme.example,Acme Ltd,Texas,Tom Becker,Customer,2023-08-16,"Asked for a quote, call back Friday"
+101190,Ethan,Brown,ethan.brown1190@wayne.example,Wayne Inc,Ohio,Dana Whitfield,Qualified,2024-04-19,"Asked for a quote, call back Friday"
+101191,Ava,Garcia,ava.garcia1191@globex.example,Globex Inc,Florida,Aisha Rahman,Unsubscribed,2024-01-17,"Asked for a quote, call back Friday"
+101192,Mia,Muller,mia.muller1192@northwind.example,Northwind Inc,Illinois,Sofia Reyes,Qualified,2023-11-01,"Prefers email,
+not phone"
+101193,Noah,Nguyen,noah.nguyen1193@umbrella.example,Umbrella LLC,Washington,Sofia Reyes,Unsubscribed,2023-03-01,
+101194,Liam,Smith,liam.smith1194@initech.example,Initech Ltd,California,Aisha Rahman,Customer,2024-03-22,"Asked for a quote, call back Friday"
+101195,Priya,Garcia,priya.garcia1195@stark.example,Stark Ltd,Colorado,Aisha Rahman,Customer,2023-08-14,
+101196,Omar,Smith,omar.smith1196@hooli.example,Hooli LLC,New York,Aisha Rahman,Contacted,2023-10-16,
+101197,Hana,Garcia,hana.garcia1197@acme.example,Acme LLC,Texas,Marcus Lee,Qualified,2023-03-09,"Prefers email,
+not phone"
+101198,Diego,Brown,diego.brown1198@wayne.example,Wayne Ltd,Ohio,Marcus Lee,Unsubscribed,2024-06-22,"Asked for a quote, call back Friday"
+101199,Ava,Garcia,ava.garcia1199@globex.example,Globex LLC,Florida,Dana Whitfield,Qualified,2023-11-22,"Wants ""annual plan"" pricing"
+101200,Omar,Muller,omar.muller1200@northwind.example,Northwind LLC,Illinois,Sofia Reyes,Qualified,2023-09-06,Met at the spring trade show

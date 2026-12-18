@@ -1,0 +1,5 @@
+Name,ID,Email,Level,Shirt Size,Paid,Newsletter,Interests
+Amina Khan,1001,amina@example.com,Beginner,Small,yes,no,Art;Music
+Bilal Ahmed,1002,bilal@example.com,Intermediate,Medium,TRUE,x,Sport
+Carla Gomez,1003,carla@example.com,advanced,Large,no,1,Science;Art
+Dev Patel,1004,dev@example.com,Beginner,Medium,✓,,Music

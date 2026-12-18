@@ -1,0 +1,11 @@
+SKU,Product,Qty,Price,Location,Supplier
+A100,Blue Mug,40,9.99,Shelf 1,Acme
+A101,Red Mug,25,9.99,Shelf 1,Acme
+A102,Green Mug,12,10.50,Shelf 2,Acme
+B200,Steel Bottle,60,18.00,Shelf 3,Hydro
+B201,Glass Bottle,35,14.25,Shelf 3,Hydro
+C300,Tote Bag,80,6.40,Shelf 4,Canvas Co
+C301,Backpack,15,32.00,Shelf 4,Canvas Co
+D400,Notebook,200,2.10,Shelf 5,Paper Ltd
+D401,Pen Set,150,3.75,Shelf 5,Paper Ltd
+E500,Desk Lamp,22,21.00,Shelf 6,Bright
