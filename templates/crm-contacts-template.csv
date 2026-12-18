@@ -1,0 +1,6 @@
+﻿Contact ID,First name,Last name,Email,Company,State,Salesperson,Lead status,Created,Notes
+100001,Ava,Smith,ava.smith@acme.example,Acme Ltd,Texas,Dana Whitfield,New,2026-01-12,
+100002,Liam,Garcia,liam.garcia@northwind.example,Northwind Inc,Ohio,Marcus Lee,Contacted,2026-02-03,Asked for a quote
+100003,Mia,Khan,mia.khan@globex.example,Globex LLC,Texas,Dana Whitfield,Qualified,2026-02-18,
+100004,Noah,Nguyen,noah.nguyen@initech.example,Initech Ltd,Florida,Sofia Reyes,Customer,2026-03-07,Prefers email
+100005,Zoe,Brown,zoe.brown@hooli.example,Hooli Inc,Ohio,Marcus Lee,New,2026-03-21,

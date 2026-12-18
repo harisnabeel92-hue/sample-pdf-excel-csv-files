@@ -1,0 +1,5 @@
+﻿Name,Organisation,Role,Email,Ticket type,Paid
+Amina Khan,Northwind Training,Trainer,amina@northwind.example,Speaker,yes
+Daniel Brooks,Contoso Ltd,Engineer,daniel@contoso.example,Standard,yes
+Mei Tanaka,Fabrikam,Designer,mei@fabrikam.example,Standard,no
+Tom Becker,Acme Ltd,Manager,tom@acme.example,VIP,yes
